@@ -25,14 +25,15 @@ Open `index.html` in a browser.
 python3 cli.py --count                        # 3,929 courses
 python3 cli.py --count --lecture-only         # 2,075 lectures
 python3 cli.py --credits 1 --lecture-only     # one-credit lectures
+python3 cli.py --majors open                  # non-majors explicitly welcome
 python3 cli.py --level 4 --lecture-only       # 400-level lectures
 python3 cli.py quantum --subject PHYS         # search code, title, description
 python3 cli.py --page 2 --per-page 50         # pagination
 python3 cli.py --text                         # human-readable output (JSON by default)
 ```
 
-All filters combine: `--subject`, `--level`, `--credits`, `--lecture-only`, and query
-terms (AND'd).
+All filters combine: `--subject`, `--level`, `--credits`, `--majors`, `--lecture-only`,
+and query terms (AND'd).
 
 ## Dataset
 
@@ -45,6 +46,7 @@ terms (AND'd).
   "lecture": true,
   "credits_min": 1,
   "credits_max": 1,
+  "major_restriction": null,
   "description": "..."
 }
 ```
@@ -54,6 +56,9 @@ terms (AND'd).
   study abroad, colloquium, tutorial, co-op, project and report, enrollment.
 - `credits_min`/`credits_max` come from the catalog's `(3 credits)` / `(1-19 credits)`
   notation and are equal for fixed-credit courses.
+- `major_restriction` is `"restricted"` (majors/minors only), `"open"` (non-majors
+  explicitly welcome), or `null`. **Only 16 of 3,929 entries state this at all**, so
+  `null` means the catalog is silent — not that non-majors are welcome.
 
 ## Rebuilding
 

@@ -4,6 +4,9 @@ const $ = id => document.getElementById(id);
 const list = $('list'), search = $('search'), subjectSel = $('subject'), hideNT = $('hideNonTrad'), perPageSel = $('perPage');
 const levelBox = $('levelBox'), levelOpts = $('levelOpts'), levelLbl = $('levelLbl');
 const creditsBox = $('creditsBox'), creditsOpts = $('creditsOpts'), creditsLbl = $('creditsLbl');
+const majorsBox = $('majorsBox'), majorsOpts = $('majorsOpts'), majorsLbl = $('majorsLbl');
+const MAJORS_FILTERS = [['restricted', 'Restricted to majors'], ['open', 'Open to non-majors'], ['unstated', 'Not stated']];
+const majorBucket = c => c.major_restriction || 'unstated';
 
 // Non-traditional "courses": activity slots rather than taught classes.
 const NONTRAD = /\bstudy abroad\b|\btravel abroad\b|\bstudy tour\b|\b(indepdendent|independent|directed|individual|special)\s+(study|studies|research|reading)\b|\b(undergraduate|graduate|doctoral)\s+research\b|\bresearch\s+(and|project|experience)\b|^research$|\bthesis\b|\bdissertation\b|\binternship\b|\bpracticum\b|\bfield\s+(study|studies|work|experience)\b|\bcolloquium\b|\btutorial\b|\bco-op\b|\bcooperative\s+education\b|\bproject\s+and\s+report\b|\benrollment\b/i;
@@ -27,6 +30,12 @@ const creditValues = [...new Set(courses.flatMap(c => [c.credits_min, c.credits_
   .filter(v => v != null && v <= 6).sort((a, b) => a - b);
 for (const v of creditValues) {
   creditsOpts.appendChild(checkbox(v, v === 1 ? '1 credit' : v + ' credits'));
+}
+// populate major-restriction checkboxes, with counts so the sparsity is visible
+const majorCounts = {};
+for (const c of courses) majorCounts[majorBucket(c)] = (majorCounts[majorBucket(c)] || 0) + 1;
+for (const [value, label] of MAJORS_FILTERS) {
+  majorsOpts.appendChild(checkbox(value, `${label} (${majorCounts[value] || 0})`));
 }
 $('foot').textContent = `Source: ${DATA.source} · generated ${DATA.generated} · ${DATA.count} courses with no prerequisites/corequisites.`;
 
@@ -64,11 +73,13 @@ function render() {
   const subj = subjectSel.value;
   const lvls = picked(levelOpts);
   const creds = picked(creditsOpts).map(Number);
+  const mjs = picked(majorsOpts);
   const matches = [];
   for (const c of courses) {
     if (subj && c.subject !== subj) continue;
     if (lvls.length && !lvls.includes(c.number[0])) continue;
     if (creds.length && !(c.credits_min != null && creds.some(n => c.credits_min <= n && n <= c.credits_max))) continue;
+    if (mjs.length && !mjs.includes(majorBucket(c))) continue;
     if (hideNT.checked && isNonTrad(c)) continue;
     if (q && !(c.code.toLowerCase().includes(q) || c.title.toLowerCase().includes(q) || c.description.toLowerCase().includes(q))) continue;
     matches.push(c);
@@ -97,21 +108,22 @@ function render() {
   $('meta').textContent = matches.length + (matches.length === 1 ? ' course' : ' courses');
   levelLbl.textContent = summarize(lvls);
   creditsLbl.textContent = summarize(creds);
+  majorsLbl.textContent = summarize(mjs.map(v => (MAJORS_FILTERS.find(f => f[0] === v) || [v])[1].toLowerCase()));
 }
 
 search.addEventListener('input', () => { page = 0; render(); });
 subjectSel.addEventListener('change', () => { page = 0; render(); });
-for (const box of [levelOpts, creditsOpts]) {
+for (const box of [levelOpts, creditsOpts, majorsOpts]) {
   box.addEventListener('change', () => { page = 0; render(); });
 }
 // close an open filter menu when clicking anywhere else
-for (const box of [levelBox, creditsBox]) {
+for (const box of [levelBox, creditsBox, majorsBox]) {
   box.addEventListener('toggle', () => {
-    if (box.open) for (const other of [levelBox, creditsBox]) if (other !== box) other.open = false;
+    if (box.open) for (const other of [levelBox, creditsBox, majorsBox]) if (other !== box) other.open = false;
   });
 }
 document.addEventListener('click', e => {
-  for (const box of [levelBox, creditsBox]) if (box.open && !box.contains(e.target)) box.open = false;
+  for (const box of [levelBox, creditsBox, majorsBox]) if (box.open && !box.contains(e.target)) box.open = false;
 });
 hideNT.addEventListener('change', () => { page = 0; render(); });
 perPageSel.addEventListener('change', () => { page = 0; render(); });

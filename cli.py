@@ -50,7 +50,8 @@ def credits_label(c):
     return f"{lo} cr" if lo == hi else f"{lo}-{hi} cr"
 
 
-def filter_courses(courses, terms, subject=None, level=None, lecture_only=False, credits=None):
+def filter_courses(courses, terms, subject=None, level=None, lecture_only=False, credits=None,
+                   majors=None):
     """Same matching rules as the CLI and the webapp."""
     terms = [t.lower() for t in terms if t.strip()]
     out = []
@@ -62,6 +63,10 @@ def filter_courses(courses, terms, subject=None, level=None, lecture_only=False,
         if credits is not None:
             lo, hi = c.get("credits_min"), c.get("credits_max")
             if lo is None or not (lo <= credits <= hi):
+                continue
+        if majors:
+            bucket = c.get("major_restriction") or "unstated"
+            if bucket != majors:
                 continue
         if lecture_only and is_non_lecture(c):
             continue
@@ -93,6 +98,9 @@ def main():
     ap.add_argument("--level", help="course level: first digit of the course number, e.g. 4")
     ap.add_argument("--credits", type=int, metavar="N",
                     help="courses offered for N credits (a 1-19 credit course matches any N in range)")
+    ap.add_argument("--majors", choices=["restricted", "open", "unstated"], metavar="{restricted,open,unstated}",
+                    help="major restriction: restricted (majors/minors only), open (non-majors "
+                         "explicitly welcome), or unstated (catalog says nothing)")
     ap.add_argument("--lecture-only", action="store_true",
                     help="hide non-lecture courses (research, thesis, study abroad, "
                          "internship, etc.) — same as the webapp's checkbox")
@@ -140,7 +148,7 @@ def main():
         return
 
     matches = filter_courses(courses, args.query, args.subject, args.level, args.lecture_only,
-                             args.credits)
+                             args.credits, args.majors)
 
     if args.count:
         emit(str(len(matches)) if args.text else {"matches": len(matches)}, args.text)
@@ -179,6 +187,7 @@ def main():
                 "non_lecture": is_non_lecture(c),
                 "credits_min": c.get("credits_min"),
                 "credits_max": c.get("credits_max"),
+                "major_restriction": c.get("major_restriction"),
                 "description": c["description"],
             }
             for c in slice_
