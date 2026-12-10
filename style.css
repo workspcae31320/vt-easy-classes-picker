@@ -16,15 +16,34 @@
     border: 1px solid var(--border); background: var(--panel2); color: var(--text); font-size: 15px;
   }
   #search:focus { outline: 2px solid var(--accent); border-color: transparent; }
-  #subject, #perPage, #level, #credits {
+  #subject, #perPage {
     padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
     background: var(--panel2); color: var(--text); font-size: 15px;
     flex: 0 0 auto; /* fixed widths so selecting an option can't reflow the header */
   }
   #subject { width: 250px; }
-  #level { width: 130px; }
-  #credits { width: 120px; }
   #perPage { width: 105px; }
+  /* multi-select filters: a summary that opens a checklist */
+  .multi { position: relative; flex: 0 0 auto; }
+  .multi > summary {
+    list-style: none; cursor: pointer; padding: 8px 10px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--panel2); font-size: 15px;
+    white-space: nowrap; user-select: none;
+  }
+  .multi > summary::-webkit-details-marker { display: none; }
+  .multi > summary::after { content: ' \25be'; color: var(--muted); font-size: 11px; }
+  .multi[open] > summary { border-color: var(--accent); }
+  .multi .opts {
+    position: absolute; top: calc(100% + 4px); left: 0; z-index: 20; min-width: 150px;
+    background: var(--panel2); border: 1px solid var(--border); border-radius: 8px;
+    padding: 6px; max-height: 260px; overflow: auto; box-shadow: 0 8px 24px rgba(0,0,0,.45);
+  }
+  .multi .opt {
+    display: flex; align-items: center; gap: 8px; padding: 5px 8px; border-radius: 6px;
+    font-size: 14px; cursor: pointer; white-space: nowrap;
+  }
+  .multi .opt:hover { background: var(--panel); }
+  .multi .opt input { accent-color: var(--accent); width: 15px; height: 15px; cursor: pointer; }
   .toggle {
     display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted);
     cursor: pointer; white-space: nowrap; user-select: none;
