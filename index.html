@@ -1,108 +1,19 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>VT Easy Classes Picker — No-Prerequisite Virginia Tech Courses</title>
-<meta name="description" content="Find easy classes at Virginia Tech with no prerequisites. Browse 3,929 VT courses, filter by subject, level or credits, or take a quiz for recommendations.">
-<link rel="canonical" href="https://workspcae31320.github.io/vt-easy-classes-picker/">
-<meta name="theme-color" content="#12141a">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VT Easy Classes Picker</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
-
-<meta property="og:type" content="website">
-<meta property="og:site_name" content="VT Easy Classes Picker">
-<meta property="og:title" content="VT Easy Classes Picker — No-Prerequisite Virginia Tech Courses">
-<meta property="og:description" content="Browse 3,929 Virginia Tech courses with no prerequisites or corequisites, or take a short quiz to get course recommendations.">
-<meta property="og:url" content="https://workspcae31320.github.io/vt-easy-classes-picker/">
-<meta property="og:image" content="https://workspcae31320.github.io/vt-easy-classes-picker/og.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="VT Easy Classes Picker — No-Prerequisite Virginia Tech Courses">
-<meta name="twitter:description" content="Browse 3,929 Virginia Tech courses with no prerequisites, or take a short quiz for recommendations.">
-<meta name="twitter:image" content="https://workspcae31320.github.io/vt-easy-classes-picker/og.png">
-
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@graph": [
-    {
-      "@type": "WebSite",
-      "@id": "https://workspcae31320.github.io/vt-easy-classes-picker/#website",
-      "url": "https://workspcae31320.github.io/vt-easy-classes-picker/",
-      "name": "VT Easy Classes Picker",
-      "description": "Browse Virginia Tech courses with no prerequisites or corequisites, and get course recommendations from a short interest quiz.",
-      "inLanguage": "en"
-    },
-    {
-      "@type": "Dataset",
-      "@id": "https://workspcae31320.github.io/vt-easy-classes-picker/#dataset",
-      "name": "Virginia Tech courses with no prerequisites",
-      "description": "3,929 Virginia Tech catalog courses whose descriptions contain no prerequisite, corequisite, or enrollment requirement text, each flagged as a lecture or an activity slot.",
-      "url": "https://workspcae31320.github.io/vt-easy-classes-picker/",
-      "isAccessibleForFree": true,
-      "license": "https://github.com/workspcae31320/vt-easy-classes-picker/blob/main/LICENSE",
-      "creator": { "@type": "Organization", "name": "workspcae31320", "url": "https://github.com/workspcae31320" },
-      "spatialCoverage": { "@type": "Place", "name": "Virginia Tech, Blacksburg, Virginia" },
-      "variableMeasured": ["course code", "subject", "course number", "title", "description", "lecture"],
-      "distribution": [
-        {
-          "@type": "DataDownload",
-          "encodingFormat": "application/json",
-          "contentUrl": "https://workspcae31320.github.io/vt-easy-classes-picker/no_prereq_vt_classes.json"
-        }
-      ]
-    }
-  ]
-}
-</script>
-<style>
-  body { max-width: 44rem; margin: 0 auto; padding: 2.5rem 1.25rem; background: #12141a; color: #e8eaf0;
-         font: 17px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-  h1 { font-size: 2rem; line-height: 1.2; margin: 0 0 .5rem; }
-  h1 span, a { color: #ff6b00; }
-  .lede { color: #9aa1b2; margin: 0 0 2rem; }
-  h2 { font-size: 1.15rem; margin: 2rem 0 .5rem; }
-  ul { padding-left: 1.1rem; }
-  li { margin-bottom: .55rem; }
-  code { background: #1b1e27; border: 1px solid #2e3342; border-radius: 4px; padding: 1px 5px; font-size: .9em; }
-  footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #2e3342; color: #9aa1b2; font-size: .9rem; }
-</style>
 </head>
 <body>
-<header>
-  <h1>VT <span>Easy Classes Picker</span></h1>
-  <p class="lede">Every Virginia Tech course whose catalog description lists <strong>no prerequisites or
-     corequisites</strong> — 3,929 of them, with the research, thesis, internship and other
-     activity slots labelled so you can filter them out.</p>
-</header>
+<h1>VT Easy Classes Picker</h1>
+<p>3,929 Virginia Tech courses with no prerequisites or corequisites.</p>
 
-<main>
-  <h2>Pick a way in</h2>
-  <ul>
-    <li><a href="browse.html">Browse all no-prerequisite courses</a> — search by code, title or
-        description; filter by subject, course level, credit count, or lectures only.</li>
-    <li><a href="quiz.html">Take the interest quiz</a> — ten either/or questions, then course
-        recommendations that match your answers.</li>
-    <li><a href="no_prereq_vt_classes.json">Download the dataset (JSON)</a> — for scripts,
-        notebooks, and other tools.</li>
-  </ul>
-
-  <h2>For developers</h2>
-  <p>The same data is available as a command-line tool and a local JSON API, so you can query it from
-     scripts or other apps:</p>
-  <pre><code>python3 cli.py --count                      # 3,929 courses
-python3 cli.py --lecture-only --level 2      # 2000-level lectures
-python3 cli.py --credits 1 --lecture-only    # one-credit lectures
-python3 cli.py "data" --subject STAT         # full-text search
-python3 cli.py --serve                       # http://127.0.0.1:8765/api/courses</code></pre>
-  <p><a href="https://github.com/workspcae31320/vt-easy-classes-picker#readme">Read the documentation
-     on GitHub</a>.</p>
-</main>
-
-<footer>
-  <p>Data scraped from <a href="https://catalog.vt.edu/">the Virginia Tech course catalog</a>.
-     Not affiliated with Virginia Tech. Course information can change — confirm with the registrar.</p>
-</footer>
+<ul>
+  <li><a href="browse.html">Browse and search</a> — filter by subject, level, credits, or lectures only.</li>
+  <li><a href="no_prereq_vt_classes.json">Download the data</a> — JSON, one object per course.</li>
+  <li><a href="README.md">Read the docs</a> — CLI usage and the data format.</li>
+</ul>
 </body>
 </html>

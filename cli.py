@@ -73,43 +73,6 @@ def filter_courses(courses, terms, subject=None, level=None, lecture_only=False,
     return out
 
 
-def serve(path, port):
-    """Tiny JSON API over the course data, for quiz.html and other clients."""
-    from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
-    from urllib.parse import urlparse, parse_qs
-
-    data = json.loads(Path(path).read_text(encoding="utf-8"))
-    courses = data["courses"]
-
-    class Handler(BaseHTTPRequestHandler):
-        def do_GET(self):
-            u = urlparse(self.path)
-            qs = {k: v[0] for k, v in parse_qs(u.query).items()}
-            if u.path == "/api/courses":
-                m = filter_courses(courses, qs.get("q", "").split(),
-                                   qs.get("subject"), qs.get("level"),
-                                   qs.get("lecture_only", "") in ("1", "true", "yes"),
-                                   int(qs["credits"]) if qs.get("credits", "").lstrip("-").isdigit() else None)
-                body = {"total": data["count"], "matches": len(m), "courses": m}
-            elif u.path == "/health":
-                body = {"ok": True}
-            else:
-                self.send_error(404)
-                return
-            raw = json.dumps(body, ensure_ascii=False).encode("utf-8")
-            self.send_response(200)
-            self.send_header("Content-Type", "application/json; charset=utf-8")
-            self.send_header("Access-Control-Allow-Origin", "*")
-            self.send_header("Content-Length", str(len(raw)))
-            self.end_headers()
-            self.wfile.write(raw)
-
-        def log_message(self, fmt, *a):
-            pass
-
-    ThreadingHTTPServer(("127.0.0.1", port), Handler).serve_forever()
-
-
 def emit(obj, text):
     if text:
         print(obj)
@@ -139,17 +102,9 @@ def main():
     ap.add_argument("--count", action="store_true", help="print only the match count")
     ap.add_argument("--subjects", action="store_true", help="list subject codes with names and counts")
     ap.add_argument("--levels", action="store_true", help="list course levels with counts")
-    ap.add_argument("--serve", nargs="?", const=8765, metavar="PORT",
-                    help="run a local JSON API on PORT (default 8765) for quiz.html")
     ap.add_argument("--data", default=str(Path(__file__).parent / "no_prereq_vt_classes.json"),
                     help="path to the course JSON (default: next to this script)")
     args = ap.parse_args()
-
-    if args.serve:
-        port = int(args.serve)
-        print(f"serving {args.data} on http://127.0.0.1:{port} (open quiz.html)", file=sys.stderr)
-        serve(args.data, port)
-        return
 
     data = json.loads(Path(args.data).read_text(encoding="utf-8"))
     courses = data["courses"]

@@ -1,6 +1,0 @@
-User-agent: *
-Allow: /
-Disallow: /cli.py
-Disallow: /build.py
-
-Sitemap: https://workspcae31320.github.io/vt-easy-classes-picker/sitemap.xml
