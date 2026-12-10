@@ -1,0 +1,58 @@
+  :root {
+    --bg: #12141a; --panel: #1b1e27; --panel2: #232734; --text: #e8eaf0;
+    --muted: #9aa1b2; --accent: #ff6b00; --border: #2e3342;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font: 15px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; }
+  header {
+    position: sticky; top: 0; z-index: 10; background: var(--panel);
+    border-bottom: 1px solid var(--border); padding: 12px 16px;
+  }
+  .top { display: flex; gap: 10px; align-items: center; flex-wrap: wrap; max-width: 1100px; margin: 0 auto; }
+  h1 { font-size: 17px; white-space: nowrap; }
+  h1 span { color: var(--accent); }
+  #search {
+    flex: 1; min-width: 200px; padding: 8px 12px; border-radius: 8px;
+    border: 1px solid var(--border); background: var(--panel2); color: var(--text); font-size: 15px;
+  }
+  #search:focus { outline: 2px solid var(--accent); border-color: transparent; }
+  #subject, #perPage, #level {
+    padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--panel2); color: var(--text); font-size: 15px;
+    flex: 0 0 auto; /* fixed widths so selecting an option can't reflow the header */
+  }
+  #subject { width: 250px; }
+  #level { width: 130px; }
+  #perPage { width: 105px; }
+  .toggle {
+    display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted);
+    cursor: pointer; white-space: nowrap; user-select: none;
+  }
+  .toggle input { accent-color: var(--accent); width: 15px; height: 15px; cursor: pointer; }
+  #meta { max-width: 1100px; margin: 8px auto 0; color: var(--muted); font-size: 13px; }
+  .pager {
+    max-width: 1100px; margin: 12px auto; display: flex; gap: 12px;
+    align-items: center; justify-content: center; color: var(--muted); font-size: 14px;
+  }
+  .pager button {
+    padding: 6px 14px; border-radius: 8px; border: 1px solid var(--border);
+    background: var(--panel2); color: var(--text); font-size: 14px; cursor: pointer;
+  }
+  .pager button:hover:not(:disabled) { border-color: var(--accent); color: var(--accent); }
+  .pager button:disabled { opacity: .4; cursor: default; }
+  main { max-width: 1100px; margin: 0 auto; padding: 16px; }
+  .card {
+    background: var(--panel); border: 1px solid var(--border); border-radius: 10px;
+    margin-bottom: 8px; overflow: hidden;
+  }
+  .card-head { display: flex; gap: 12px; align-items: baseline; padding: 10px 14px; cursor: pointer; }
+  .card-head:hover { background: var(--panel2); }
+  .code { font-weight: 700; color: var(--accent); white-space: nowrap; font-variant-numeric: tabular-nums; }
+  .title { flex: 1; }
+  .chev { color: var(--muted); transition: transform .15s; font-size: 12px; }
+  .card.open .chev { transform: rotate(90deg); }
+  .desc { display: none; padding: 0 14px 12px; color: var(--muted); font-size: 14px; border-top: 1px dashed var(--border); margin-top: 0; padding-top: 10px; }
+  .card.open .desc { display: block; }
+  .empty { text-align: center; color: var(--muted); padding: 40px 0; }
+  mark { background: transparent; color: var(--accent); font-weight: 700; }
+  footer { max-width: 1100px; margin: 0 auto; padding: 0 16px 24px; color: var(--muted); font-size: 12px; }
