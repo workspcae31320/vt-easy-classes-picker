@@ -1,0 +1,10845 @@
+{
+ "AAEC 1005": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 1006": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 2104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 3015": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 3974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAEC 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 1504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 2024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 2124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 3714": {
+  "policy": "only",
+  "majors": [
+   "ABA",
+   "ACIS"
+  ],
+  "term": "202701",
+  "raw": "(ABA , ACIS MAJORS ONLY)"
+ },
+ "ACIS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ACIS 5994": {
+  "policy": "only",
+  "majors": [
+   "ACIS"
+  ],
+  "term": "202701",
+  "raw": "(ACIS MAJORS ONLY)"
+ },
+ "ACIS 7994": {
+  "policy": "only",
+  "majors": [
+   "GBUA"
+  ],
+  "term": "202701",
+  "raw": "(GBUA MAJORS ONLY)"
+ },
+ "ADV 2134": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "PH"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , PH MAJORS ONLY)"
+ },
+ "AFST 1714": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 1814": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 2754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AFST 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AHRM 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AHRM 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AHRM 2404": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 3004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 4054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 4754": {
+  "policy": "only",
+  "majors": [
+   "EDCT"
+  ],
+  "term": "202701",
+  "raw": "(EDCT MAJORS ONLY)"
+ },
+ "ALCE 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 5154": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 6984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 7964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALCE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 1234": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 2604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 2974": {
+  "policy": "only",
+  "majors": [
+   "APSC"
+  ],
+  "term": "202701",
+  "raw": "(APSC MAJORS ONLY)"
+ },
+ "ALS 2994": {
+  "policy": "only",
+  "majors": [
+   "APSC"
+  ],
+  "term": "202701",
+  "raw": "(APSC MAJORS ONLY)"
+ },
+ "ALS 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 4974": {
+  "policy": "only",
+  "majors": [
+   "APSC"
+  ],
+  "term": "202701",
+  "raw": "(APSC MAJORS ONLY)"
+ },
+ "ALS 4994": {
+  "policy": "only",
+  "majors": [
+   "APSC"
+  ],
+  "term": "202701",
+  "raw": "(APSC MAJORS ONLY)"
+ },
+ "ALS 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 5954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ALS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 2994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 5234": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 6974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 6984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AOE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 1704": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 2404": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 2434": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 2454": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 4034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 2124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 2714": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 2824": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 3974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 4984": {
+  "policy": "only",
+  "majors": [
+   "APSC"
+  ],
+  "term": "202701",
+  "raw": "(APSC MAJORS ONLY)"
+ },
+ "APSC 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 5534": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "APSC 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARBC 2774": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARBC 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARBC 3304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARBC 3414": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARBC 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARBC 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 1044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 3115": {
+  "policy": "only",
+  "majors": [
+   "AAD",
+   "ARCH",
+   "IDS"
+  ],
+  "term": "202701",
+  "raw": "(AAD , ARCH , IDS MAJORS ONLY)"
+ },
+ "ARCH 4954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ARCH 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 1004": {
+  "policy": "except",
+  "majors": [
+   "CTCH",
+   "GRAP",
+   "STU"
+  ],
+  "term": "202701",
+  "raw": "Available to All Majors EXCEPT: CTCH , GRAP , STU"
+ },
+ "ART 1104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 1204": {
+  "policy": "only",
+  "majors": [
+   "ART",
+   "CTCH",
+   "GRAP",
+   "STU"
+  ],
+  "term": "202701",
+  "raw": "(ART , CTCH , GRAP , STU MAJORS ONLY)"
+ },
+ "ART 1214": {
+  "policy": "only",
+  "majors": [
+   "ART",
+   "CTCH",
+   "GRAP",
+   "STU"
+  ],
+  "term": "202701",
+  "raw": "(ART , CTCH , GRAP , STU MAJORS ONLY)"
+ },
+ "ART 1404": {
+  "policy": "only",
+  "majors": [
+   "ART",
+   "CTCH",
+   "GRAP",
+   "STU"
+  ],
+  "term": "202701",
+  "raw": "(ART , CTCH , GRAP , STU MAJORS ONLY)"
+ },
+ "ART 1504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 1604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 2386": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 2974": {
+  "policy": "only",
+  "majors": [
+   "ART",
+   "CTCH",
+   "GRAP",
+   "STU",
+   "VAS"
+  ],
+  "term": "202701",
+  "raw": "(ART , CTCH , GRAP , STU , VAS MAJORS ONLY)"
+ },
+ "ART 3054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 3184": {
+  "policy": "only",
+  "majors": [
+   "ART",
+   "CTCH",
+   "GRAP",
+   "STU"
+  ],
+  "term": "202701",
+  "raw": "(ART , CTCH , GRAP , STU MAJORS ONLY)"
+ },
+ "ART 3884": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 4894": {
+  "policy": "only",
+  "majors": [
+   "CTCH",
+   "STU"
+  ],
+  "term": "202701",
+  "raw": "(CTCH , STU MAJORS ONLY)"
+ },
+ "ART 4964": {
+  "policy": "only",
+  "majors": [
+   "CTCH"
+  ],
+  "term": "202701",
+  "raw": "(CTCH MAJORS ONLY)"
+ },
+ "ART 4974": {
+  "policy": "only",
+  "majors": [
+   "GRAP"
+  ],
+  "term": "202701",
+  "raw": "(GRAP MAJORS ONLY)"
+ },
+ "ART 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ART 5904": {
+  "policy": "only",
+  "majors": [
+   "MCP"
+  ],
+  "term": "202701",
+  "raw": "(MCP MAJORS ONLY)"
+ },
+ "ART 5964": {
+  "policy": "only",
+  "majors": [
+   "MCP"
+  ],
+  "term": "202701",
+  "raw": "(MCP MAJORS ONLY)"
+ },
+ "ART 5974": {
+  "policy": "only",
+  "majors": [
+   "CTEC",
+   "MCP"
+  ],
+  "term": "202701",
+  "raw": "(CTEC , MCP MAJORS ONLY)"
+ },
+ "ART 5994": {
+  "policy": "only",
+  "majors": [
+   "MCP"
+  ],
+  "term": "202701",
+  "raw": "(MCP MAJORS ONLY)"
+ },
+ "AS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ASPT 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ASPT 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AT 0194": {
+  "policy": "only",
+  "majors": [
+   "AT"
+  ],
+  "term": "202701",
+  "raw": "(AT MAJORS ONLY)"
+ },
+ "AT 0974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AT 0984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BC 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BC 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BC 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BC 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BC 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BC 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BCHM 5994": {
+  "policy": "only",
+  "majors": [
+   "BCHM",
+   "LSBC"
+  ],
+  "term": "202701",
+  "raw": "(BCHM , LSBC MAJORS ONLY)"
+ },
+ "BCHM 7994": {
+  "policy": "only",
+  "majors": [
+   "BCHM",
+   "LSBC"
+  ],
+  "term": "202701",
+  "raw": "(BCHM , LSBC MAJORS ONLY)"
+ },
+ "BDS 2005": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BDS 2006": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BDS 4864": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 1054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 1106": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 1116": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 6004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIOL 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIT 2164": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIT 4964": {
+  "policy": "only",
+  "majors": [
+   "BIT",
+   "CMA"
+  ],
+  "term": "202701",
+  "raw": "(BIT , CMA MAJORS ONLY)"
+ },
+ "BIT 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIT 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIT 5114": {
+  "policy": "only",
+  "majors": [
+   "BAD",
+   "CMA",
+   "GSCR",
+   "IT"
+  ],
+  "term": "202701",
+  "raw": "(BAD , CMA , GSCR , IT MAJORS ONLY)"
+ },
+ "BIT 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIT 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BIT 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 3004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 3224": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 4984": {
+  "policy": "only",
+  "majors": [
+   "BMES"
+  ],
+  "term": "202701",
+  "raw": "(BMES MAJORS ONLY)"
+ },
+ "BMES 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 5024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 5944": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMES 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMSP 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMSP 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMVS 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMVS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMVS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMVS 5014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMVS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMVS 5994": {
+  "policy": "only",
+  "majors": [
+   "BMVS"
+  ],
+  "term": "202701",
+  "raw": "(BMVS MAJORS ONLY)"
+ },
+ "BMVS 6064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMVS 6074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BMVS 7994": {
+  "policy": "only",
+  "majors": [
+   "BMVS"
+  ],
+  "term": "202701",
+  "raw": "(BMVS MAJORS ONLY)"
+ },
+ "BSE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BSE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BSE 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BSE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BSE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BSE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BSE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BSE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "BUS 1004": {
+  "policy": "only",
+  "majors": [
+   "ABA",
+   "ACIS",
+   "BIT",
+   "BUS",
+   "CFPF",
+   "CMA",
+   "EEMG",
+   "EIT",
+   "FBDA",
+   "FIN",
+   "HTM",
+   "MCA",
+   "MGT",
+   "MHR",
+   "MKTG",
+   "PSLM",
+   "RLST"
+  ],
+  "term": "202701",
+  "raw": "(ABA , ACIS , BIT , BUS , CFPF , CMA , EEMG , EIT , FBDA , FIN , HTM , MCA , MGT , MHR , MKTG , PSLM , RLST MAJORS ONLY)"
+ },
+ "BUS 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 2804": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEM 2104": {
+  "policy": "only",
+  "majors": [
+   "AOE",
+   "ARCH",
+   "BC",
+   "BMES",
+   "BSE",
+   "CE",
+   "CEM",
+   "CHE",
+   "CPE",
+   "CS",
+   "EE",
+   "GE",
+   "ISE",
+   "ME",
+   "MINE",
+   "MSE",
+   "REAL"
+  ],
+  "term": "202701",
+  "raw": "(AOE , ARCH , BC , BMES , BSE , CE , CEM , CHE , CPE , CS , EE , GE , ISE , ME , MINE , MSE , REAL MAJORS ONLY)"
+ },
+ "CEM 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CEM 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHE 4144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHE 4904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 1016": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 5894": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHEM 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 3474": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CHN 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CINE 2054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CINE 2064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CINE 2144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CINE 4144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 1134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 2234": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 2444": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 2454": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CLA 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CMDA 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CMDA 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CMDA 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "COMM 1004": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "MJ",
+   "PR",
+   "SMA"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , MJ , PR , SMA MAJORS ONLY)"
+ },
+ "COMM 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "COMM 2084": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "MJ",
+   "PR",
+   "SMA"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , MJ , PR , SMA MAJORS ONLY)"
+ },
+ "COMM 2964": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "CSSI",
+   "MJ",
+   "PR",
+   "SMA"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , CSSI , MJ , PR , SMA MAJORS ONLY)"
+ },
+ "COMM 2974H": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "CSSI",
+   "MJ",
+   "PR",
+   "SMA"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , CSSI , MJ , PR , SMA MAJORS ONLY)"
+ },
+ "COMM 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "COMM 4964": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "CSSI",
+   "MJ",
+   "PR",
+   "SMA"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , CSSI , MJ , PR , SMA MAJORS ONLY)"
+ },
+ "COMM 4974": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "CSSI",
+   "MJ",
+   "PR",
+   "SMA"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , CSSI , MJ , PR , SMA MAJORS ONLY)"
+ },
+ "COMM 4994": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "CSSI",
+   "MJ",
+   "PR",
+   "SMA"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , CSSI , MJ , PR , SMA MAJORS ONLY)"
+ },
+ "COMM 5034": {
+  "policy": "only",
+  "majors": [
+   "COMM",
+   "COMN",
+   "RPTM"
+  ],
+  "term": "202701",
+  "raw": "(COMM , COMN , RPTM MAJORS ONLY)"
+ },
+ "COMM 5904": {
+  "policy": "only",
+  "majors": [
+   "COMN",
+   "RPTM"
+  ],
+  "term": "202701",
+  "raw": "(COMN , RPTM MAJORS ONLY)"
+ },
+ "COMM 5974": {
+  "policy": "only",
+  "majors": [
+   "COMN",
+   "RPTM"
+  ],
+  "term": "202701",
+  "raw": "(COMN , RPTM MAJORS ONLY)"
+ },
+ "COMM 5994": {
+  "policy": "only",
+  "majors": [
+   "COMN",
+   "RPTM"
+  ],
+  "term": "202701",
+  "raw": "(COMN , RPTM MAJORS ONLY)"
+ },
+ "CONS 2304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CONS 4964": {
+  "policy": "only",
+  "majors": [
+   "CONS"
+  ],
+  "term": "202701",
+  "raw": "(CONS MAJORS ONLY)"
+ },
+ "CONS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CONS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "COS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "COS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "COS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "COS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "COS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CRIM 2754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CRIM 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CRIM 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CRIM 3124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CRIM 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CRIM 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CRIM 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 1014": {
+  "policy": "except",
+  "majors": [
+   "CPE",
+   "CS",
+   "DCC",
+   "SC"
+  ],
+  "term": "202701",
+  "raw": "Available to All Majors EXCEPT: CPE , CS , DCC , SC"
+ },
+ "CS 1064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 1114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 2164": {
+  "policy": "except",
+  "majors": [
+   "CS",
+   "DCC"
+  ],
+  "term": "202701",
+  "raw": "Available to All Majors EXCEPT: CS , DCC"
+ },
+ "CS 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 5714": {
+  "policy": "only",
+  "majors": [
+   "CS",
+   "CSA",
+   "DCC",
+   "ISE",
+   "SC",
+   "SYSE"
+  ],
+  "term": "202701",
+  "raw": "(CS , CSA , DCC , ISE , SC , SYSE MAJORS ONLY)"
+ },
+ "CS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CS 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CSES 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "CSES 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DANC 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DANC 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DANC 2024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DANC 2104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DASC 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DASC 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DASC 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DASC 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DASC 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DASC 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DASC 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "DASC 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECE 2164": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECE 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECE 5904": {
+  "policy": "only",
+  "majors": [
+   "CPE",
+   "EE"
+  ],
+  "term": "202701",
+  "raw": "(CPE , EE MAJORS ONLY)"
+ },
+ "ECE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECE 5984": {
+  "policy": "only",
+  "majors": [
+   "APEL",
+   "CMNW",
+   "CPE",
+   "CPI",
+   "CRA",
+   "ECRA",
+   "EE",
+   "ERES",
+   "MCHL",
+   "MNSY",
+   "NWCS",
+   "PHTN",
+   "RFMW",
+   "SFTW",
+   "SPCS",
+   "WCSP"
+  ],
+  "term": "202701",
+  "raw": "(APEL , CMNW , CPE , CPI , CRA , ECRA , EE , ERES , MCHL , MNSY , NWCS , PHTN , RFMW , SFTW , SPCS , WCSP MAJORS ONLY)"
+ },
+ "ECE 5994": {
+  "policy": "only",
+  "majors": [
+   "CPE",
+   "EE"
+  ],
+  "term": "202701",
+  "raw": "(CPE , EE MAJORS ONLY)"
+ },
+ "ECE 7994": {
+  "policy": "only",
+  "majors": [
+   "CPE",
+   "EE"
+  ],
+  "term": "202701",
+  "raw": "(CPE , EE MAJORS ONLY)"
+ },
+ "ECON 1104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECON 2005": {
+  "policy": "except",
+  "majors": [
+   "ECAS"
+  ],
+  "term": "202701",
+  "raw": "Available to All Majors EXCEPT: ECAS"
+ },
+ "ECON 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECON 2974H": {
+  "policy": "only",
+  "majors": [
+   "ECAS",
+   "ECON"
+  ],
+  "term": "202701",
+  "raw": "(ECAS , ECON MAJORS ONLY)"
+ },
+ "ECON 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECON 4864": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECON 4964": {
+  "policy": "only",
+  "majors": [
+   "ECAS",
+   "ECON"
+  ],
+  "term": "202701",
+  "raw": "(ECAS , ECON MAJORS ONLY)"
+ },
+ "ECON 4974": {
+  "policy": "only",
+  "majors": [
+   "ECAS",
+   "ECON"
+  ],
+  "term": "202701",
+  "raw": "(ECAS , ECON MAJORS ONLY)"
+ },
+ "ECON 4974H": {
+  "policy": "only",
+  "majors": [
+   "ECAS",
+   "ECON"
+  ],
+  "term": "202701",
+  "raw": "(ECAS , ECON MAJORS ONLY)"
+ },
+ "ECON 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECON 4994": {
+  "policy": "only",
+  "majors": [
+   "ECAS"
+  ],
+  "term": "202701",
+  "raw": "(ECAS MAJORS ONLY)"
+ },
+ "ECON 4994H": {
+  "policy": "only",
+  "majors": [
+   "ECAS"
+  ],
+  "term": "202701",
+  "raw": "(ECAS MAJORS ONLY)"
+ },
+ "ECON 5974": {
+  "policy": "only",
+  "majors": [
+   "ECAS",
+   "ECON",
+   "ECSG"
+  ],
+  "term": "202701",
+  "raw": "(ECAS , ECON , ECSG MAJORS ONLY)"
+ },
+ "ECON 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECON 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ECON 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCI 2614": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCI 4244": {
+  "policy": "only",
+  "majors": [
+   "ELE"
+  ],
+  "term": "202701",
+  "raw": "(ELE MAJORS ONLY)"
+ },
+ "EDCI 4964": {
+  "policy": "only",
+  "majors": [
+   "MTHE"
+  ],
+  "term": "202701",
+  "raw": "(MTHE MAJORS ONLY)"
+ },
+ "EDCI 5264": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCI 5764": {
+  "policy": "only",
+  "majors": [
+   "EDCI"
+  ],
+  "term": "202701",
+  "raw": "(EDCI MAJORS ONLY)"
+ },
+ "EDCI 5784": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCI 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCI 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCI 5994": {
+  "policy": "only",
+  "majors": [
+   "EDCI"
+  ],
+  "term": "202701",
+  "raw": "(EDCI MAJORS ONLY)"
+ },
+ "EDCI 6944": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCI 7994": {
+  "policy": "only",
+  "majors": [
+   "EDCI"
+  ],
+  "term": "202701",
+  "raw": "(EDCI MAJORS ONLY)"
+ },
+ "EDCO 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCO 6524": {
+  "policy": "only",
+  "majors": [
+   "EDCO"
+  ],
+  "term": "202701",
+  "raw": "(EDCO MAJORS ONLY)"
+ },
+ "EDCO 7994": {
+  "policy": "only",
+  "majors": [
+   "EDCO"
+  ],
+  "term": "202701",
+  "raw": "(EDCO MAJORS ONLY)"
+ },
+ "EDCT 2604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCT 4964": {
+  "policy": "only",
+  "majors": [
+   "AGIE",
+   "CTED",
+   "TCHE"
+  ],
+  "term": "202701",
+  "raw": "(AGIE , CTED , TCHE MAJORS ONLY)"
+ },
+ "EDCT 5784": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCT 5964": {
+  "policy": "only",
+  "majors": [
+   "EDCT"
+  ],
+  "term": "202701",
+  "raw": "(EDCT MAJORS ONLY)"
+ },
+ "EDCT 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCT 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDCT 7994": {
+  "policy": "only",
+  "majors": [
+   "EDCT"
+  ],
+  "term": "202701",
+  "raw": "(EDCT MAJORS ONLY)"
+ },
+ "EDEP 7964": {
+  "policy": "only",
+  "majors": [
+   "EDCI"
+  ],
+  "term": "202701",
+  "raw": "(EDCI MAJORS ONLY)"
+ },
+ "EDEP 7994": {
+  "policy": "only",
+  "majors": [
+   "EDCI"
+  ],
+  "term": "202701",
+  "raw": "(EDCI MAJORS ONLY)"
+ },
+ "EDIT 7994": {
+  "policy": "only",
+  "majors": [
+   "XIT"
+  ],
+  "term": "202701",
+  "raw": "(XIT MAJORS ONLY)"
+ },
+ "EDTE 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "EDTE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 1215": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 2724": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 4094": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 6974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 1105": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 1504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 1524": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 1614": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 1654": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 1664": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 1704": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 1714": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 2024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 2444": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 3544": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGL 7994": {
+  "policy": "only",
+  "majors": [
+   "RW"
+  ],
+  "term": "202701",
+  "raw": "(RW MAJORS ONLY)"
+ },
+ "ENGR 2004A": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGR 2004E": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGR 2004R": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGR 2004S": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGR 3124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENGR 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENSC 1016": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 2254": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 2264": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 4254": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 5624": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 6004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ENT 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ESM 5174": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ESM 5305": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ESM 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ESM 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ESM 6974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ESM 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FA 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIN 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIN 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 2324": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 2514": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 3964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 4424": {
+  "policy": "only",
+  "majors": [
+   "FISC",
+   "WLC"
+  ],
+  "term": "202701",
+  "raw": "(FISC , WLC MAJORS ONLY)"
+ },
+ "FIW 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 6984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FIW 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 2744": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FL 5974": {
+  "policy": "only",
+  "majors": [
+   "FLCL"
+  ],
+  "term": "202701",
+  "raw": "(FLCL MAJORS ONLY)"
+ },
+ "FMD 1204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FMD 4034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FMD 4244": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FMD 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FMD 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FMD 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FNAD 3900": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FNAD 3950H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FNAD 5900": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FR 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FR 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FR 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FR 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FR 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FR 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FR 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FR 5974": {
+  "policy": "only",
+  "majors": [
+   "FLCL"
+  ],
+  "term": "202701",
+  "raw": "(FLCL MAJORS ONLY)"
+ },
+ "FR 5994": {
+  "policy": "only",
+  "majors": [
+   "FLCL"
+  ],
+  "term": "202701",
+  "raw": "(FLCL MAJORS ONLY)"
+ },
+ "FREC 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 2124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 2414": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 2554": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 3964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 5714G": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FREC 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 2024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 2044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "FST 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 1084": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 1104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 2054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 2064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 2244": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 3034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 3104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 3314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 4354": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 5354G": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 5424": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOG 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 1034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 1064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 1104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 1124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 2004": {
+  "policy": "only",
+  "majors": [
+   "GEOS"
+  ],
+  "term": "202701",
+  "raw": "(GEOS MAJORS ONLY)"
+ },
+ "GEOS 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 4354": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 6304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GEOS 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 3474": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GER 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GR 6974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GRAD 5134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GRAD 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GRAD 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GRAD 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "GRAD 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 1134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 1434": {
+  "policy": "only",
+  "majors": [
+   "CPED",
+   "ECDE",
+   "HD"
+  ],
+  "term": "202701",
+  "raw": "(CPED , ECDE , HD MAJORS ONLY)"
+ },
+ "HD 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 2314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 3024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 5754": {
+  "policy": "only",
+  "majors": [
+   "HD"
+  ],
+  "term": "202701",
+  "raw": "(HD MAJORS ONLY)"
+ },
+ "HD 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HD 5974": {
+  "policy": "only",
+  "majors": [
+   "HD"
+  ],
+  "term": "202701",
+  "raw": "(HD MAJORS ONLY)"
+ },
+ "HD 5994": {
+  "policy": "only",
+  "majors": [
+   "HD"
+  ],
+  "term": "202701",
+  "raw": "(HD MAJORS ONLY)"
+ },
+ "HD 7994": {
+  "policy": "only",
+  "majors": [
+   "HD"
+  ],
+  "term": "202701",
+  "raw": "(HD MAJORS ONLY)"
+ },
+ "HEB 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HEB 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HEB 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 1025": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 1084": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 1115": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 1116": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 1215": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 1216": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 2054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 2234": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 2494": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 2604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 2614": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3164": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3324": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3344": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3544": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 3705": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 5694": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HIST 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 2104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 2264": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 2334": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 2664": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 4954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 5754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HNFE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HORT 2164": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 2314": {
+  "policy": "only",
+  "majors": [
+   "ABA",
+   "ACIS",
+   "BIT",
+   "BUS",
+   "CFPF",
+   "CMA",
+   "EEMG",
+   "EIT",
+   "FBDA",
+   "FIN",
+   "FREL",
+   "HTM",
+   "MCA",
+   "MGT",
+   "MHR",
+   "MKTG",
+   "PSLM",
+   "RELC",
+   "RELR",
+   "RLST"
+  ],
+  "term": "202701",
+  "raw": "(ABA , ACIS , BIT , BUS , CFPF , CMA , EEMG , EIT , FBDA , FIN , FREL , HTM , MCA , MGT , MHR , MKTG , PSLM , RELC , RELR , RLST MAJORS ONLY)"
+ },
+ "HTM 2434": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 2454": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 2464": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 3044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 3424": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 3484": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 4444": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 6974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HTM 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 1074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 1504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 1604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 1704": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 2204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 2404": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 2504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "HUM 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 1114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 2124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 3204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 3224": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 3234": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 4094": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IDS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 1034": {
+  "policy": "only",
+  "majors": [
+   "EDGE",
+   "EUTS",
+   "IPPL",
+   "IREL",
+   "IS",
+   "NSFA",
+   "PSCI"
+  ],
+  "term": "202701",
+  "raw": "(EDGE , EUTS , IPPL , IREL , IS , NSFA , PSCI MAJORS ONLY)"
+ },
+ "IS 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 2044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 2054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 2064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 2484": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 3115": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 3116": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 3796": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "IS 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISC 1006": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 5994": {
+  "policy": "only",
+  "majors": [
+   "ISE",
+   "SYSE"
+  ],
+  "term": "202701",
+  "raw": "(ISE , SYSE MAJORS ONLY)"
+ },
+ "ISE 6984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ISE 7994": {
+  "policy": "only",
+  "majors": [
+   "ISE"
+  ],
+  "term": "202701",
+  "raw": "(ISE MAJORS ONLY)"
+ },
+ "ITAL 1204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 3474": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITAL 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITDS 1114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITDS 1224": {
+  "policy": "only",
+  "majors": [
+   "AAD",
+   "CAUS",
+   "ITDS"
+  ],
+  "term": "202701",
+  "raw": "(AAD , CAUS , ITDS MAJORS ONLY)"
+ },
+ "ITDS 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITDS 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITDS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITDS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ITDS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JMC 2074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 3474": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JPN 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JUD 2134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JUD 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JUD 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JUD 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JUD 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JUD 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "JUD 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAHS 1124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAHS 2104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAHS 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAHS 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAHS 3954G": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAHS 4114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAHS 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAHS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 1254": {
+  "policy": "only",
+  "majors": [
+   "AAD",
+   "ECOC",
+   "LAR"
+  ],
+  "term": "202701",
+  "raw": "(AAD , ECOC , LAR MAJORS ONLY)"
+ },
+ "LAR 2554": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 3044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 4034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 5084": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAR 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LAT 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 1414": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 5464": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "LDRS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 1025": {
+  "policy": "except",
+  "majors": [
+   "GE",
+   "MATH"
+  ],
+  "term": "202701",
+  "raw": "Available to All Majors EXCEPT: GE , MATH"
+ },
+ "MATH 1044": {
+  "policy": "only",
+  "majors": [
+   "MATH"
+  ],
+  "term": "202701",
+  "raw": "(MATH MAJORS ONLY)"
+ },
+ "MATH 1524": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 1536": {
+  "policy": "only",
+  "majors": [
+   "AAD",
+   "ARCH",
+   "CAUS",
+   "IDS",
+   "ITDS",
+   "LAR"
+  ],
+  "term": "202701",
+  "raw": "(AAD , ARCH , CAUS , IDS , ITDS , LAR MAJORS ONLY)"
+ },
+ "MATH 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 2994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 5516": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MATH 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ME 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ME 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ME 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ME 4984": {
+  "policy": "only",
+  "majors": [
+   "ME"
+  ],
+  "term": "202701",
+  "raw": "(ME MAJORS ONLY)"
+ },
+ "ME 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ME 5694": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ME 5754": {
+  "policy": "only",
+  "majors": [
+   "EM",
+   "ME",
+   "NE"
+  ],
+  "term": "202701",
+  "raw": "(EM , ME , NE MAJORS ONLY)"
+ },
+ "ME 5904": {
+  "policy": "only",
+  "majors": [
+   "ME"
+  ],
+  "term": "202701",
+  "raw": "(ME MAJORS ONLY)"
+ },
+ "ME 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "ME 5984": {
+  "policy": "only",
+  "majors": [
+   "EM",
+   "ME",
+   "NE"
+  ],
+  "term": "202701",
+  "raw": "(EM , ME , NE MAJORS ONLY)"
+ },
+ "ME 5994": {
+  "policy": "only",
+  "majors": [
+   "ME"
+  ],
+  "term": "202701",
+  "raw": "(ME MAJORS ONLY)"
+ },
+ "ME 7994": {
+  "policy": "only",
+  "majors": [
+   "ME"
+  ],
+  "term": "202701",
+  "raw": "(ME MAJORS ONLY)"
+ },
+ "MGT 1104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 2064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 2204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 2504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 3804": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 3964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 3974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 4094": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 4334": {
+  "policy": "only",
+  "majors": [
+   "EIT",
+   "HTM",
+   "MCA",
+   "MGT",
+   "MHR"
+  ],
+  "term": "202701",
+  "raw": "(EIT , HTM , MCA , MGT , MHR MAJORS ONLY)"
+ },
+ "MGT 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 5804": {
+  "policy": "only",
+  "majors": [
+   "GSCR",
+   "IT"
+  ],
+  "term": "202701",
+  "raw": "(GSCR , IT MAJORS ONLY)"
+ },
+ "MGT 5964": {
+  "policy": "only",
+  "majors": [
+   "BAD"
+  ],
+  "term": "202701",
+  "raw": "(BAD MAJORS ONLY)"
+ },
+ "MGT 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 6984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MGT 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MINE 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MINE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MINE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MINE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MINE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MINE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MINE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MINE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MKTG 3134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MKTG 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MKTG 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MKTG 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MKTG 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MKTG 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MKTG 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MKTG 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 5304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MSE 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MTRG 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MTRG 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MTRG 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MTRG 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MTRG 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MTRG 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 1005": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 1104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 1144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 1154": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 1164": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 1294": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2116": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2514": {
+  "policy": "only",
+  "majors": [
+   "MUS"
+  ],
+  "term": "202701",
+  "raw": "(MUS MAJORS ONLY)"
+ },
+ "MUS 2524": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2534": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2544": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2554": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2564": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2574": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2584": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2594": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2614": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2624": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2634": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2644": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2654": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2664": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2674": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2684": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2734": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 3064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 3314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 3414": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 3814": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5514": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5524": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5534": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5564": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5574": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5584": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5594": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5634": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5684": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5744": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "MUS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NANO 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NANO 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NDIG 1104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NDIG 3684": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NDIG 4114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 2025": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 2364": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 2464": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NEUR 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NR 1984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NR 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NR 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NR 3964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NR 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NR 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NR 5884": {
+  "policy": "only",
+  "majors": [
+   "MNR"
+  ],
+  "term": "202701",
+  "raw": "(MNR MAJORS ONLY)"
+ },
+ "NR 5954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NR 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NSEG 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NSEG 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NSEG 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NSEG 5904": {
+  "policy": "only",
+  "majors": [
+   "NE"
+  ],
+  "term": "202701",
+  "raw": "(NE MAJORS ONLY)"
+ },
+ "NSEG 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "NSEG 5994": {
+  "policy": "only",
+  "majors": [
+   "NE"
+  ],
+  "term": "202701",
+  "raw": "(NE MAJORS ONLY)"
+ },
+ "NSEG 7994": {
+  "policy": "only",
+  "majors": [
+   "NE"
+  ],
+  "term": "202701",
+  "raw": "(NE MAJORS ONLY)"
+ },
+ "PHIL 1204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 1304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 1404": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 1504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 2304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 3314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 3324": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 4224": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHIL 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 1004": {
+  "policy": "only",
+  "majors": [
+   "PH"
+  ],
+  "term": "202701",
+  "raw": "(PH MAJORS ONLY)"
+ },
+ "PHS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 2994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 3014": {
+  "policy": "only",
+  "majors": [
+   "PH"
+  ],
+  "term": "202701",
+  "raw": "(PH MAJORS ONLY)"
+ },
+ "PHS 3534": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 4044": {
+  "policy": "only",
+  "majors": [
+   "PH"
+  ],
+  "term": "202701",
+  "raw": "(PH MAJORS ONLY)"
+ },
+ "PHS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 5034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 1056": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 2215": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 2404": {
+  "policy": "only",
+  "majors": [
+   "PHYS"
+  ],
+  "term": "202701",
+  "raw": "(PHYS MAJORS ONLY)"
+ },
+ "PHYS 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 2994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 3314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PHYS 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PM 3684": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PM 4744": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PM 4914": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PM 4964": {
+  "policy": "only",
+  "majors": [
+   "PM"
+  ],
+  "term": "202701",
+  "raw": "(PM MAJORS ONLY)"
+ },
+ "PM 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PM 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PORT 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PORT 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PORT 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PORT 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PORT 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PPE 3314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PPE 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PR 2044": {
+  "policy": "only",
+  "majors": [
+   "ADV",
+   "COMM",
+   "PR"
+  ],
+  "term": "202701",
+  "raw": "(ADV , COMM , PR MAJORS ONLY)"
+ },
+ "PSCI 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 1034": {
+  "policy": "only",
+  "majors": [
+   "EDGE",
+   "EUTS",
+   "IPPL",
+   "IREL",
+   "IS",
+   "NSFA",
+   "PSCI"
+  ],
+  "term": "202701",
+  "raw": "(EDGE , EUTS , IPPL , IREL , IS , NSFA , PSCI MAJORS ONLY)"
+ },
+ "PSCI 1084": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 2044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 2054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 2064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 2164": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 2484": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 3004": {
+  "policy": "only",
+  "majors": [
+   "EDGE",
+   "EUTS",
+   "IPPL",
+   "IREL",
+   "IS",
+   "NSFA",
+   "PSCI"
+  ],
+  "term": "202701",
+  "raw": "(EDGE , EUTS , IPPL , IREL , IS , NSFA , PSCI MAJORS ONLY)"
+ },
+ "PSCI 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 5254": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 5354": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 5364": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 5514": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSCI 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSVP 2044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSVP 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSVP 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 2994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 4244": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202701",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 4264": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202701",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 4274": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202701",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 4284": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202701",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 4364": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202701",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 5966": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 5994": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202701",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 6966": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 7964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "PSYC 7994": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202701",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "REAL 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "REAL 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RED 1604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RED 2654": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RED 4604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RED 4664": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RED 4964": {
+  "policy": "only",
+  "majors": [
+   "RED"
+  ],
+  "term": "202701",
+  "raw": "(RED MAJORS ONLY)"
+ },
+ "RED 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RED 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 1034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 1054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 1074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 1084": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 1134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 1504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 2124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 2134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 2444": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 2464": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 2484": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 2504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 3024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 3504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RLCL 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "RUS 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 2154": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 3964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 3994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SBIO 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 1084": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 2104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 2604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SOC 5994": {
+  "policy": "only",
+  "majors": [
+   "SOC"
+  ],
+  "term": "202701",
+  "raw": "(SOC MAJORS ONLY)"
+ },
+ "SOC 7994": {
+  "policy": "only",
+  "majors": [
+   "SOC"
+  ],
+  "term": "202701",
+  "raw": "(SOC MAJORS ONLY)"
+ },
+ "SPAN 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 2784": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 4964H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPAN 5974": {
+  "policy": "only",
+  "majors": [
+   "FLCL"
+  ],
+  "term": "202701",
+  "raw": "(FLCL MAJORS ONLY)"
+ },
+ "SPAN 5994": {
+  "policy": "only",
+  "majors": [
+   "FLCL"
+  ],
+  "term": "202701",
+  "raw": "(FLCL MAJORS ONLY)"
+ },
+ "SPES 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 2244": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPES 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 1044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 2244": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 2314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 2554": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 4464": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SPIA 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 2704": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STAT 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STL 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STL 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 1504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 2034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 2054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 2454": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 2464": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 2604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 3284": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 3314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 3334": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 4754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 5364": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 6614": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "STS 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SYSB 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "SYSB 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 2024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 2244": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 2404": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 2424": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 3014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 3104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 3124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 4304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 4704": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 5416": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 5426": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 5436": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TA 5974": {
+  "policy": "only",
+  "majors": [
+   "TA"
+  ],
+  "term": "202701",
+  "raw": "(TA MAJORS ONLY)"
+ },
+ "TA 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TBMH 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TBMH 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TBMH 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "TBMH 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5324": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5414": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5424": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5564": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5624": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5644": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 6984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UAP 7994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 1604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 1984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 2524": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 2544": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 2554": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UH 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "UNIV 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "WATR 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "WATR 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "WGS 1824": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "WGS 2224": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "WGS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "WGS 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "WGS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "WGS 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202701",
+  "raw": "None"
+ },
+ "AAD 1004": {
+  "policy": "only",
+  "majors": [
+   "AAD",
+   "CAUS"
+  ],
+  "term": "202609",
+  "raw": "(AAD , CAUS MAJORS ONLY)"
+ },
+ "AAD 1204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AAEC 3444": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AAEC 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AFST 2204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AFST 2454": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AFST 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AHRM 1104": {
+  "policy": "only",
+  "majors": [
+   "CONS",
+   "FMD",
+   "PM",
+   "RED"
+  ],
+  "term": "202609",
+  "raw": "(CONS , FMD , PM , RED MAJORS ONLY)"
+ },
+ "ALCE 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ALCE 4884": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ALCE 5044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ALCE 5104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ALS 1034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ALS 2204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ALS 3404": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ALS 7964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AOE 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AOE 5024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AOE 5034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AOE 5104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AOE 5304": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AOE 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "APS 3124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "APS 4094": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "APS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "APS 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "APSC 1504": {
+  "policy": "only",
+  "majors": [
+   "APSC"
+  ],
+  "term": "202609",
+  "raw": "(APSC MAJORS ONLY)"
+ },
+ "APSC 1524": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "APSC 3964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ARBC 3474": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ARCH 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ARCH 3116": {
+  "policy": "only",
+  "majors": [
+   "AAD",
+   "ARCH"
+  ],
+  "term": "202609",
+  "raw": "(AAD , ARCH MAJORS ONLY)"
+ },
+ "ART 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ART 1304": {
+  "policy": "only",
+  "majors": [
+   "ART",
+   "CTCH",
+   "GRAP",
+   "STU"
+  ],
+  "term": "202609",
+  "raw": "(ART , CTCH , GRAP , STU MAJORS ONLY)"
+ },
+ "ART 2385": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ART 2984": {
+  "policy": "only",
+  "majors": [
+   "ART",
+   "CTCH",
+   "GRAP",
+   "STU"
+  ],
+  "term": "202609",
+  "raw": "(ART , CTCH , GRAP , STU MAJORS ONLY)"
+ },
+ "ART 3074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ART 3104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ART 3674": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AT 0504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AT 0594": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "AT 0714": {
+  "policy": "only",
+  "majors": [
+   "AT"
+  ],
+  "term": "202609",
+  "raw": "(AT MAJORS ONLY)"
+ },
+ "AT 0994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BC 1014": {
+  "policy": "only",
+  "majors": [
+   "BC"
+  ],
+  "term": "202609",
+  "raw": "(BC MAJORS ONLY)"
+ },
+ "BC 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BC 5514": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BCHM 1014": {
+  "policy": "only",
+  "majors": [
+   "BCHM",
+   "BIOC",
+   "BION",
+   "LSBC"
+  ],
+  "term": "202609",
+  "raw": "(BCHM , BIOC , BION , LSBC MAJORS ONLY)"
+ },
+ "BCHM 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIOL 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIOL 1014": {
+  "policy": "except",
+  "majors": [
+   "AEE",
+   "AGED",
+   "AGRI",
+   "AGSC",
+   "APSC",
+   "BCHM",
+   "BIOC",
+   "BIOL",
+   "BSE",
+   "CBNU",
+   "CHEM",
+   "CNEU",
+   "CSES",
+   "CSNU",
+   "CSS",
+   "DASC",
+   "ECAS",
+   "EI",
+   "ENSC",
+   "ER",
+   "EXPN",
+   "FISC",
+   "FOR",
+   "FSCI",
+   "FST",
+   "GEOS",
+   "HNFE",
+   "HORT",
+   "MDCH",
+   "MICB",
+   "NANO",
+   "NEUR",
+   "NR",
+   "NRC",
+   "NRR",
+   "PHYS",
+   "PPWS",
+   "PSD",
+   "PSYC",
+   "SBIO",
+   "SYSB",
+   "WLC",
+   "WOOD",
+   "WSCI"
+  ],
+  "term": "202609",
+  "raw": "Available to All Majors EXCEPT: AEE , AGED , AGRI , AGSC , APSC , BCHM , BIOC , BIOL , BSE , CBNU , CHEM , CNEU , CSES , CSNU , CSS , DASC , ECAS , EI , ENSC , ER , EXPN , FISC , FOR , FSCI , FST , GEOS , HNFE , HORT , MDCH , MICB , NANO , NEUR , NR , NRC , NRR , PHYS , PPWS , PSD , PSYC , SBIO , SYSB , WLC , WOOD , WSCI"
+ },
+ "BIOL 1034": {
+  "policy": "except",
+  "majors": [
+   "BIOL",
+   "MICB"
+  ],
+  "term": "202609",
+  "raw": "Available to All Majors EXCEPT: BIOL , MICB"
+ },
+ "BIOL 1064": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIOL 1105": {
+  "policy": "except",
+  "majors": [
+   "BIOL",
+   "MICB"
+  ],
+  "term": "202609",
+  "raw": "Available to All Majors EXCEPT: BIOL , MICB"
+ },
+ "BIOL 2974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIOL 2994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIOL 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIOL 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIOL 6014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIT 4854": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BIT 5624": {
+  "policy": "only",
+  "majors": [
+   "BAD"
+  ],
+  "term": "202609",
+  "raw": "(BAD MAJORS ONLY)"
+ },
+ "BMES 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BMES 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BMES 6984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "BSE 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CEM 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CEM 4964": {
+  "policy": "only",
+  "majors": [
+   "BC",
+   "CE",
+   "CEM"
+  ],
+  "term": "202609",
+  "raw": "(BC , CE , CEM MAJORS ONLY)"
+ },
+ "CHE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CHE 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CHE 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CHE 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CHEM 1004": {
+  "policy": "only",
+  "majors": [
+   "CHEM",
+   "MDCH",
+   "POLY"
+  ],
+  "term": "202609",
+  "raw": "(CHEM , MDCH , POLY MAJORS ONLY)"
+ },
+ "CHEM 1015": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CHEM 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CHN 2734": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CLA 2464": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CMDA 1634": {
+  "policy": "only",
+  "majors": [
+   "CMDA"
+  ],
+  "term": "202609",
+  "raw": "(CMDA MAJORS ONLY)"
+ },
+ "CMST 2064": {
+  "policy": "only",
+  "majors": [
+   "COMM"
+  ],
+  "term": "202609",
+  "raw": "(COMM MAJORS ONLY)"
+ },
+ "COMM 1015": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "COMM 2974": {
+  "policy": "only",
+  "majors": [
+   "CMST",
+   "CSSI",
+   "MJ",
+   "PR",
+   "SMA"
+  ],
+  "term": "202609",
+  "raw": "(CMST , CSSI , MJ , PR , SMA MAJORS ONLY)"
+ },
+ "COS 1004": {
+  "policy": "only",
+  "majors": [
+   "ESCI"
+  ],
+  "term": "202609",
+  "raw": "(ESCI MAJORS ONLY)"
+ },
+ "COS 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CRIM 2504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CRIM 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CS 1054": {
+  "policy": "except",
+  "majors": [
+   "CPE",
+   "CS",
+   "DCC",
+   "EE",
+   "SC"
+  ],
+  "term": "202609",
+  "raw": "Available to All Majors EXCEPT: CPE , CS , DCC , EE , SC"
+ },
+ "CS 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CS 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CS 5925": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CSES 2244": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CSES 3124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CSES 3144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CSES 4334": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "DASC 1574": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "DASC 3274": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ECE 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ECON 1004": {
+  "policy": "only",
+  "majors": [
+   "ECAS"
+  ],
+  "term": "202609",
+  "raw": "(ECAS MAJORS ONLY)"
+ },
+ "ECON 1204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ECON 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ECON 2994H": {
+  "policy": "only",
+  "majors": [
+   "ECAS",
+   "ECON"
+  ],
+  "term": "202609",
+  "raw": "(ECAS , ECON MAJORS ONLY)"
+ },
+ "ECON 5125": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDCI 1004": {
+  "policy": "only",
+  "majors": [
+   "AGIE",
+   "CTED",
+   "ELAE",
+   "ELE",
+   "HSSE",
+   "MTHE",
+   "TCHE"
+  ],
+  "term": "202609",
+  "raw": "(AGIE , CTED , ELAE , ELE , HSSE , MTHE , TCHE MAJORS ONLY)"
+ },
+ "EDCI 3144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDCI 3964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDCI 5224": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDCI 5244": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDCI 5754": {
+  "policy": "only",
+  "majors": [
+   "EDCI"
+  ],
+  "term": "202609",
+  "raw": "(EDCI MAJORS ONLY)"
+ },
+ "EDCI 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDCI 6984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDCT 4034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDCT 5754": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDEP 2444": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "EDEP 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGE 1414": {
+  "policy": "only",
+  "majors": [
+   "GE"
+  ],
+  "term": "202609",
+  "raw": "(GE MAJORS ONLY)"
+ },
+ "ENGE 1984": {
+  "policy": "only",
+  "majors": [
+   "GE"
+  ],
+  "term": "202609",
+  "raw": "(GE MAJORS ONLY)"
+ },
+ "ENGE 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGL 1004": {
+  "policy": "only",
+  "majors": [
+   "CW",
+   "ENGL",
+   "LL",
+   "PTW",
+   "TSC"
+  ],
+  "term": "202609",
+  "raw": "(CW , ENGL , LL , PTW , TSC MAJORS ONLY)"
+ },
+ "ENGL 1514": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGL 1624": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGL 1724": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGL 3744": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGL 4144": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGR 1984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGR 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGR 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGR 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENGR 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENSC 1015": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENT 2804": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENT 4264": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ENT 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ESM 5246G": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ESM 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FIW 2234": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FIW 6004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FNAD 3930": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FR 2714": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FR 4324": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 1024": {
+  "policy": "only",
+  "majors": [
+   "ECS",
+   "NR"
+  ],
+  "term": "202609",
+  "raw": "(ECS , NR MAJORS ONLY)"
+ },
+ "FREC 1064": {
+  "policy": "only",
+  "majors": [
+   "ERM",
+   "FORS",
+   "NR"
+  ],
+  "term": "202609",
+  "raw": "(ERM , FORS , NR MAJORS ONLY)"
+ },
+ "FREC 2134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 2274": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 3574": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 4114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 4174": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 4334": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 5954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FREC 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FST 2544": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "FST 4534": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOG 1115": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOG 1514": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOG 1524": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOG 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOG 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOG 2034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOG 2074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOG 2994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOS 1054": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOS 2014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOS 2024": {
+  "policy": "only",
+  "majors": [
+   "ESCI",
+   "GEOS",
+   "US",
+   "XT"
+  ],
+  "term": "202609",
+  "raw": "(ESCI , GEOS , US , XT MAJORS ONLY)"
+ },
+ "GEOS 2104": {
+  "policy": "only",
+  "majors": [
+   "BC",
+   "BSE",
+   "CE",
+   "CEM",
+   "CESL",
+   "CHEM",
+   "CSES",
+   "EENG",
+   "ENSC",
+   "FORS",
+   "GE",
+   "MINE",
+   "NANO",
+   "WRPM"
+  ],
+  "term": "202609",
+  "raw": "(BC , BSE , CE , CEM , CESL , CHEM , CSES , EENG , ENSC , FORS , GE , MINE , NANO , WRPM MAJORS ONLY)"
+ },
+ "GEOS 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOS 3624": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOS 4954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOS 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GEOS 6104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GR 2104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GR 5974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GRAD 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "GRAD 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HD 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HD 3114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HD 3984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HD 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 1004": {
+  "policy": "only",
+  "majors": [
+   "HIST",
+   "LAU"
+  ],
+  "term": "202609",
+  "raw": "(HIST , LAU MAJORS ONLY)"
+ },
+ "HIST 1354": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 2264": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 2504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 2624": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 2715": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 3184": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 3214": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 3554": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 3724": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HIST 5214": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HNFE 1114": {
+  "policy": "only",
+  "majors": [
+   "EAHS",
+   "HNFE",
+   "NAD"
+  ],
+  "term": "202609",
+  "raw": "(EAHS , HNFE , NAD MAJORS ONLY)"
+ },
+ "HNFE 1215": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HNFE 2254": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HNFE 5764": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HORT 2134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HTM 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HTM 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HUM 3034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "HUM 3204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "IDS 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "IDS 3124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "IDS 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "IS 3795": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "IS 4004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "IS 4174": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ISC 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ISC 1005": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ISC 1105": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ISC 1115": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ISE 5614": {
+  "policy": "only",
+  "majors": [
+   "CS",
+   "CSA",
+   "ISE",
+   "SYSE"
+  ],
+  "term": "202609",
+  "raw": "(CS , CSA , ISE , SYSE MAJORS ONLY)"
+ },
+ "ISE 6464": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ITAL 2404": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "JPN 2744": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "JPN 4994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "JUD 2414": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "JUD 3494": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "LAHS 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "LAR 1264": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "LAR 2154": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "LAR 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "LAR 5964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "LAR 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "LAT 3004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MATH 1004": {
+  "policy": "only",
+  "majors": [
+   "MATH"
+  ],
+  "term": "202609",
+  "raw": "(MATH MAJORS ONLY)"
+ },
+ "MATH 1535": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MATH 5515": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "ME 4584": {
+  "policy": "only",
+  "majors": [
+   "ME",
+   "RBMT"
+  ],
+  "term": "202609",
+  "raw": "(ME , RBMT MAJORS ONLY)"
+ },
+ "ME 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MGT 4854": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MKTG 5954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MSE 2994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MSE 4974H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MUS 1004": {
+  "policy": "only",
+  "majors": [
+   "MUS"
+  ],
+  "term": "202609",
+  "raw": "(MUS MAJORS ONLY)"
+ },
+ "MUS 1124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MUS 1134": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MUS 2115": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MUS 3164": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MUS 5554": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MUS 5614": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "MUS 5644": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "NANO 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "NDIG 3184": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "NEUR 1004": {
+  "policy": "only",
+  "majors": [
+   "CBNU",
+   "CNEU",
+   "CSNU",
+   "EXPN",
+   "NEUG",
+   "NEUR",
+   "NEUS"
+  ],
+  "term": "202609",
+  "raw": "(CBNU , CNEU , CSNU , EXPN , NEUG , NEUR , NEUS MAJORS ONLY)"
+ },
+ "NEUR 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "NEUR 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "NEUR 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "NEUR 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "NR 1234": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "NR 2234": {
+  "policy": "only",
+  "majors": [
+   "FISC",
+   "WLC"
+  ],
+  "term": "202609",
+  "raw": "(FISC , WLC MAJORS ONLY)"
+ },
+ "NR 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHIL 1604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHIL 2115": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHIL 2125": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHIL 3334": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHIL 3414": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHIL 3454": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHIL 4334": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHIL 6204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHS 4094": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHS 5714": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHS 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHYS 1055": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHYS 2074": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PHYS 2325": {
+  "policy": "only",
+  "majors": [
+   "PHYS"
+  ],
+  "term": "202609",
+  "raw": "(PHYS MAJORS ONLY)"
+ },
+ "PHYS 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PPE 1004": {
+  "policy": "only",
+  "majors": [
+   "PPE"
+  ],
+  "term": "202609",
+  "raw": "(PPE MAJORS ONLY)"
+ },
+ "PPE 2974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PPWS 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PPWS 6004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 4174": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 5115": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 5214": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 5284": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 5314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 5444": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 5504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 5574": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSCI 6124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSYC 1024": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202609",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 4214": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202609",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 4984": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202609",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "PSYC 5965": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSYC 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSYC 6965": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "PSYC 6984": {
+  "policy": "only",
+  "majors": [
+   "PSYC"
+  ],
+  "term": "202609",
+  "raw": "(PSYC MAJORS ONLY)"
+ },
+ "RED 4224": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 2204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 2414": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 2424": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 2474": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 3034": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 3204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 3454": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 5904": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RLCL 5994": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "RUS 2734": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SBIO 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SBIO 1024": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SBIO 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SOC 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SOC 1024": {
+  "policy": "only",
+  "majors": [
+   "CRI",
+   "SOC"
+  ],
+  "term": "202609",
+  "raw": "(CRI , SOC MAJORS ONLY)"
+ },
+ "SOC 2964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SOC 3314": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SOC 4094": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SOC 5204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SOC 5214": {
+  "policy": "only",
+  "majors": [
+   "SOC"
+  ],
+  "term": "202609",
+  "raw": "(SOC MAJORS ONLY)"
+ },
+ "SPAN 2764": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SPAN 3105": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SPAN 3106": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SPES 1004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SPES 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SPES 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SPES 5984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SPIA 2544": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STAT 1004": {
+  "policy": "only",
+  "majors": [
+   "STAT"
+  ],
+  "term": "202609",
+  "raw": "(STAT MAJORS ONLY)"
+ },
+ "STAT 1014": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 2154": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 2254": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 2664": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 2715": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 2984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 3104": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 3124": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 5205": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "STS 5614": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "SYSB 4974": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "TA 1004": {
+  "policy": "only",
+  "majors": [
+   "TA",
+   "TAC"
+  ],
+  "term": "202609",
+  "raw": "(TA , TAC MAJORS ONLY)"
+ },
+ "TA 5415": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "TA 5425": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "TA 5435": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "UAP 2114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "UAP 5504": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "UAP 5574": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "UAP 5784": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "UH 2604": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "UNIV 1824": {
+  "policy": "only",
+  "majors": [
+   "US"
+  ],
+  "term": "202609",
+  "raw": "(US MAJORS ONLY)"
+ },
+ "WATR 2004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "WATR 4964": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "WGS 1114": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "WGS 2204": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "WGS 4994H": {
+  "policy": "open",
+  "majors": [],
+  "term": "202609",
+  "raw": "None"
+ },
+ "CLA 2434": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "EDCT 4004": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "FIN 4984": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "FR 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "GEOG 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "GEOG 5954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "IS 4044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "JMC 4044": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "SOC 4954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "SPAN 3954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ },
+ "WGS 4954": {
+  "policy": "open",
+  "majors": [],
+  "term": "202612",
+  "raw": "None"
+ }
+}

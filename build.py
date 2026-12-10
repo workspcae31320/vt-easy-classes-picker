@@ -20,28 +20,6 @@ PREREQ_RE = re.compile(r"prerequisit|pre-requisit|\bpre:", re.IGNORECASE)
 CREDITS_RE = re.compile(r"\(\s*(\d+(?:\.\d+)?)\s*(?:[-\u2013\u2014]\s*(\d+(?:\.\d+)?))?\s*credits?\s*\)", re.IGNORECASE)
 
 
-MAJORS_OPEN = re.compile(r"\bnon-?majors?\b", re.IGNORECASE)
-MAJORS_ONLY = re.compile(
-    r"\b(?:majors?|minors?)\b[^.]{0,20}\bonly\b"
-    r"|\bonly for\b[^.]{0,60}\b(?:majors?|minors?)\b"
-    r"|\brestrict\w*\s+to\b[^.]{0,60}\b(?:majors?|minors?)\b",
-    re.IGNORECASE,
-)
-
-
-def parse_major_restriction(description):
-    """'open' when non-majors are explicitly welcomed, 'restricted' when majors/minors only.
-
-    The catalog states this for only ~16 of 3,929 courses; everything else returns None
-    (unknown), which must not be read as "open".
-    """
-    if MAJORS_OPEN.search(description):
-        return "open"
-    if MAJORS_ONLY.search(description):
-        return "restricted"
-    return None
-
-
 def parse_credits(description):
     """'(3 credits)' -> (3, 3); '(1-19 credits)' -> (1, 19); no match -> (None, None)."""
     m = CREDITS_RE.search(description)
@@ -105,11 +83,9 @@ def main():
             }
             record["lecture"] = not is_non_lecture(record)
             record["credits_min"], record["credits_max"] = parse_credits(full)
-            record["major_restriction"] = parse_major_restriction(full)
             courses.append({k: record[k] for k in
                             ("code", "subject", "number", "title", "lecture",
-                             "credits_min", "credits_max", "major_restriction",
-                             "description")})
+                             "credits_min", "credits_max", "description")})
         time.sleep(0.3)
 
     out = {

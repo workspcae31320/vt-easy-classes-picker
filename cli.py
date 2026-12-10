@@ -65,7 +65,7 @@ def filter_courses(courses, terms, subject=None, level=None, lecture_only=False,
             if lo is None or not (lo <= credits <= hi):
                 continue
         if majors:
-            bucket = c.get("major_restriction") or "unstated"
+            bucket = c.get("major_policy") or "none"
             if bucket != majors:
                 continue
         if lecture_only and is_non_lecture(c):
@@ -98,9 +98,9 @@ def main():
     ap.add_argument("--level", help="course level: first digit of the course number, e.g. 4")
     ap.add_argument("--credits", type=int, metavar="N",
                     help="courses offered for N credits (a 1-19 credit course matches any N in range)")
-    ap.add_argument("--majors", choices=["restricted", "open", "unstated"], metavar="{restricted,open,unstated}",
-                    help="major restriction: restricted (majors/minors only), open (non-majors "
-                         "explicitly welcome), or unstated (catalog says nothing)")
+    ap.add_argument("--majors", choices=["open", "except", "only", "none"], metavar="{open,except,only,none}",
+                    help="major policy from VT Banner: open (all majors), except (excludes some), "
+                         "only (specific majors only), none (not offered in a scanned term)")
     ap.add_argument("--lecture-only", action="store_true",
                     help="hide non-lecture courses (research, thesis, study abroad, "
                          "internship, etc.) — same as the webapp's checkbox")
@@ -165,7 +165,9 @@ def main():
         for c in slice_:
             tag = " [non-lecture]" if is_non_lecture(c) else ""
             cr = credits_label(c)
-            print(f"{c['code']:<14} {c['title']}{' (' + cr + ')' if cr else ''}{tag}")
+            majors = (f" [{'/'.join(c['major_codes'])}]" if c.get("major_policy") == "only"
+                      else f" [not {','.join(c['major_codes'])}]" if c.get("major_policy") == "except" else "")
+            print(f"{c['code']:<14} {c['title']}{' (' + cr + ')' if cr else ''}{majors}{tag}")
         print(f"-- showing {len(slice_)} of {len(matches)} matches, page {page} of {pages} --",
               file=sys.stderr)
         return
@@ -187,7 +189,8 @@ def main():
                 "non_lecture": is_non_lecture(c),
                 "credits_min": c.get("credits_min"),
                 "credits_max": c.get("credits_max"),
-                "major_restriction": c.get("major_restriction"),
+                "major_policy": c.get("major_policy"),
+                "major_codes": c.get("major_codes"),
                 "description": c["description"],
             }
             for c in slice_

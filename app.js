@@ -5,8 +5,13 @@ const list = $('list'), search = $('search'), subjectSel = $('subject'), hideNT 
 const levelBox = $('levelBox'), levelOpts = $('levelOpts'), levelLbl = $('levelLbl');
 const creditsBox = $('creditsBox'), creditsOpts = $('creditsOpts'), creditsLbl = $('creditsLbl');
 const majorsBox = $('majorsBox'), majorsOpts = $('majorsOpts'), majorsLbl = $('majorsLbl');
-const MAJORS_FILTERS = [['restricted', 'Restricted to majors'], ['open', 'Open to non-majors'], ['unstated', 'Not stated']];
-const majorBucket = c => c.major_restriction || 'unstated';
+const MAJORS_FILTERS = [
+  ['open', 'Open to all majors'],
+  ['except', 'Excludes some majors'],
+  ['only', 'Specific majors only'],
+  ['none', 'No data (not offered)'],
+];
+const majorBucket = c => c.major_policy || 'none';
 
 // Non-traditional "courses": activity slots rather than taught classes.
 const NONTRAD = /\bstudy abroad\b|\btravel abroad\b|\bstudy tour\b|\b(indepdendent|independent|directed|individual|special)\s+(study|studies|research|reading)\b|\b(undergraduate|graduate|doctoral)\s+research\b|\bresearch\s+(and|project|experience)\b|^research$|\bthesis\b|\bdissertation\b|\binternship\b|\bpracticum\b|\bfield\s+(study|studies|work|experience)\b|\bcolloquium\b|\btutorial\b|\bco-op\b|\bcooperative\s+education\b|\bproject\s+and\s+report\b|\benrollment\b/i;
@@ -31,7 +36,7 @@ const creditValues = [...new Set(courses.flatMap(c => [c.credits_min, c.credits_
 for (const v of creditValues) {
   creditsOpts.appendChild(checkbox(v, v === 1 ? '1 credit' : v + ' credits'));
 }
-// populate major-restriction checkboxes, with counts so the sparsity is visible
+// populate major-policy checkboxes, with counts so the coverage is visible
 const majorCounts = {};
 for (const c of courses) majorCounts[majorBucket(c)] = (majorCounts[majorBucket(c)] || 0) + 1;
 for (const [value, label] of MAJORS_FILTERS) {
@@ -47,6 +52,15 @@ const creditsLabel = c => {
   const lo = c.credits_min, hi = c.credits_max;
   if (lo == null) return '';
   return (lo === hi ? lo : lo + '\u2013' + hi) + ' cr';
+};
+
+// Who the course is open to, per VT Banner; empty when the course was not offered.
+const majorLabel = c => {
+  const codes = (c.major_codes || []).join(', ');
+  if (c.major_policy === 'open') return 'all majors';
+  if (c.major_policy === 'except') return 'not for ' + codes;
+  if (c.major_policy === 'only') return codes + ' only';
+  return '';
 };
 
 let page = 0;
@@ -92,6 +106,7 @@ function render() {
           <span class="code">${hl(c.code, q)}</span>
           <span class="title">${hl(c.title, q)}</span>
           <span class="credits">${creditsLabel(c)}</span>
+          <span class="credits">${esc(majorLabel(c))}</span>
           <span class="chev">&#9654;</span>
         </div>
         <div class="desc">${hl(c.description, q)}</div>
