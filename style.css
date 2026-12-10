@@ -16,13 +16,14 @@
     border: 1px solid var(--border); background: var(--panel2); color: var(--text); font-size: 15px;
   }
   #search:focus { outline: 2px solid var(--accent); border-color: transparent; }
-  #subject, #perPage, #level {
+  #subject, #perPage, #level, #credits {
     padding: 8px 10px; border-radius: 8px; border: 1px solid var(--border);
     background: var(--panel2); color: var(--text); font-size: 15px;
     flex: 0 0 auto; /* fixed widths so selecting an option can't reflow the header */
   }
   #subject { width: 250px; }
   #level { width: 130px; }
+  #credits { width: 120px; }
   #perPage { width: 105px; }
   .toggle {
     display: flex; align-items: center; gap: 6px; font-size: 13px; color: var(--muted);
@@ -49,6 +50,7 @@
   .card-head:hover { background: var(--panel2); }
   .code { font-weight: 700; color: var(--accent); white-space: nowrap; font-variant-numeric: tabular-nums; }
   .title { flex: 1; }
+  .credits { color: var(--muted); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .chev { color: var(--muted); transition: transform .15s; font-size: 12px; }
   .card.open .chev { transform: rotate(90deg); }
   .desc { display: none; padding: 0 14px 12px; color: var(--muted); font-size: 14px; border-top: 1px dashed var(--border); margin-top: 0; padding-top: 10px; }

@@ -53,6 +53,7 @@
   .desc { display: none; padding: 0 14px 12px; color: var(--muted); font-size: 14px; border-top: 1px dashed var(--border); padding-top: 10px; }
   .card.open .desc { display: block; }
   .chip { display: inline-block; background: var(--panel2); border: 1px solid var(--border); color: var(--muted); border-radius: 999px; padding: 1px 10px; font-size: 12px; margin-left: 6px; }
+  .credits { color: var(--muted); font-size: 12px; white-space: nowrap; font-variant-numeric: tabular-nums; }
   .err { color: #ff6b6b; }
   .progress { color: var(--muted); font-size: 13px; margin-bottom: 16px; }
   a { color: var(--accent); }
@@ -91,6 +92,13 @@
 // ---------- pure data + logic (no DOM; testable in node) ----------
 
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
+
+// "3 cr" / "1-19 cr" — courses offered for a range can be taken at any of them.
+const creditsLabel = c => {
+  const lo = c.credits_min, hi = c.credits_max;
+  if (lo == null) return "";
+  return (lo === hi ? lo : lo + "\u2013" + hi) + " cr";
+};
 
 const QUESTIONS = [
   { q: "A Saturday with nothing on it. What do you do?", opts: [
@@ -359,7 +367,8 @@ if (typeof document !== "undefined") {
       const chips = matched.map(t => '<span class="chip">' + esc(TAG_LABELS[t]) + "</span>").join("");
       card.innerHTML =
         '<div class="card-head"><span class="code">' + esc(c.code) + "</span>" +
-        '<span class="title">' + esc(c.title) + chips + '</span></div>' +
+        '<span class="title">' + esc(c.title) + chips + '</span>' +
+        '<span class="credits">' + esc(creditsLabel(c)) + '</span></div>' +
         '<div class="desc">' + esc(c.description) + "</div>";
       card.querySelector(".card-head").addEventListener("click", () => card.classList.toggle("open"));
       $("picks").appendChild(card);

@@ -49,17 +49,18 @@ python3 cli.py --count --lecture-only         # 2,075 lectures
 python3 cli.py --subjects                     # discover subject codes
 python3 cli.py quantum --subject PHYS         # search code, title, description
 python3 cli.py --level 4 --lecture-only       # 400-level lectures
+python3 cli.py --credits 1 --lecture-only     # one-credit lectures
 python3 cli.py --page 2 --per-page 50         # pagination
 python3 cli.py --text                         # human-readable output (JSON by default)
 ```
 
-All filters combine: `--subject`, `--level`, `--lecture-only`, and query terms (AND'd).
+All filters combine: `--subject`, `--level`, `--credits`, `--lecture-only`, and query terms (AND'd).
 
 ### JSON API
 
 ```
 GET /health
-GET /api/courses?q=...&subject=CS&level=4&lecture_only=1
+GET /api/courses?q=...&subject=CS&level=4&credits=3&lecture_only=1
 ```
 
 Returns `{total, matches, courses[]}`. Binds to `127.0.0.1` only; CORS `*`.
@@ -78,6 +79,8 @@ Returns `{total, matches, courses[]}`. Binds to `127.0.0.1` only; CORS `*`.
       "number": "1004",
       "title": "Exploring Architecture, Arts, and Design",
       "lecture": true,
+      "credits_min": 2,
+      "credits_max": 2,
       "description": "..."
     }
   ]
@@ -87,6 +90,10 @@ Returns `{total, matches, courses[]}`. Binds to `127.0.0.1` only; CORS `*`.
 `lecture` is `false` for activity slots: special/independent/directed study, undergraduate
 research, thesis, dissertation, internship, practicum, field study, study abroad,
 colloquium, tutorial, co-op, project and report, enrollment.
+
+`credits_min`/`credits_max` are parsed from the catalog's `(3 credits)` / `(1-19 credits)`
+notation and are equal for fixed-credit courses. Filtering by N credits keeps courses whose
+range contains N, so variable-credit courses stay reachable.
 
 ### Rebuild the data
 

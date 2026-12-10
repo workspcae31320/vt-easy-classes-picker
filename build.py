@@ -17,6 +17,18 @@ SUBJECTS = """aad aaec acis adv afst ahrm ains alce als aoe aps apsc arbc arch a
 
 TAG_RE = re.compile(r"<[^>]+>")
 PREREQ_RE = re.compile(r"prerequisit|pre-requisit|\bpre:", re.IGNORECASE)
+CREDITS_RE = re.compile(r"\(\s*(\d+(?:\.\d+)?)\s*(?:[-\u2013\u2014]\s*(\d+(?:\.\d+)?))?\s*credits?\s*\)", re.IGNORECASE)
+
+
+def parse_credits(description):
+    """'(3 credits)' -> (3, 3); '(1-19 credits)' -> (1, 19); no match -> (None, None)."""
+    m = CREDITS_RE.search(description)
+    if not m:
+        return None, None
+    lo = float(m.group(1))
+    hi = float(m.group(2)) if m.group(2) else lo
+    tidy = lambda x: int(x) if x == int(x) else x
+    return tidy(lo), tidy(hi)
 
 
 def fetch(url, retries=3):
@@ -70,7 +82,10 @@ def main():
                 "description": full,
             }
             record["lecture"] = not is_non_lecture(record)
-            courses.append(record)
+            record["credits_min"], record["credits_max"] = parse_credits(full)
+            courses.append({k: record[k] for k in
+                            ("code", "subject", "number", "title", "lecture",
+                             "credits_min", "credits_max", "description")})
         time.sleep(0.3)
 
     out = {

@@ -1,7 +1,7 @@
 const SUBJECT_NAMES = {"ASPT": "Alliance for Social, Political, Ethical & Cultural Thought (ASPECT)", "GRAD": "Graduate School (Interdisciplinary)", "MED": "School of Medicine (VTCSOM)", "ACIS": "Accounting & Information Systems", "ADV": "Advertising", "AOE": "Aerospace and Ocean Engineering", "AFST": "Africana Studies", "ALCE": "Agr, Leadership, & Comm. Ed.", "AAEC": "Agricultural and Applied Econo", "ALS": "Agriculture and Life Sciences", "AT": "Agriculutral Technology", "AINS": "American Indian Studies", "APSC": "Animal and Poultry Sciences", "APS": "Appalachian Studies", "AHRM": "Apparel, Housing, & Resour Mgt", "ARBC": "Arabic", "ARCH": "Architecture", "AAD": "Architecture, Arts, and Design", "ART": "Art and Art History", "BDS": "Behavioral Decision Science", "BCHM": "Biochemistry", "BIOL": "Biological Sciences", "BSE": "Biological Systems Engineering", "BMVS": "Biomed & Veterinary Sciences", "BMSP": "Biomed Sci & Pathobiology", "BMES": "Biomedical Engr & Sciences", "BC": "Building Construction", "BUS": "Business", "BIT": "Business Information Tech", "EDCT": "Career and Technical Education", "CHE": "Chemical Engineering", "CHEM": "Chemistry", "CHN": "Chinese", "CINE": "Cinema", "CEE": "Civil and Environmental Engineering", "CLA": "Classics", "COS": "College of Science", "COMM": "Communication", "CMST": "Communication Studies", "CMDA": "Comp Modeling & Data Analytics", "CS": "Computer Science", "CEM": "Construction Engineering & Mgt", "CONS": "Consumer Studies", "CEP": "Cooperative Education Program", "CRIM": "Criminology", "CSES": "Crop and Soil Environmental Science", "DASC": "Dairy Science", "DANC": "Dance", "ECON": "Economics", "EDCO": "Education, Counseling", "EDCI": "Education, Curriculum and Instruction", "EDEP": "Educational Psychology", "ECE": "Electrical & Computer Engineering", "ENGR": "Engineering", "ENGE": "Engineering Education", "ESM": "Engineering Science and Mechanics", "ENGL": "English", "ENT": "Entomology", "ENSC": "Environmental Science", "FCS": "Family and Consumer Science", "FMD": "Fashion Merchandising & Design", "FIN": "Finance, Insurance, and Business", "FNAD": "Financial Aid", "FA": "Fine Arts", "FIW": "Fish and Wildlife Sciences", "FST": "Food Science and Technology", "FL": "Foreign Language", "FREC": "Forest Resources & Environmental Conservation", "VT": "Free Elective", "FR": "French", "GEOG": "Geography", "GEOS": "Geosciences", "GER": "German", "GR": "Greek", "HEB": "Hebrew", "HIST": "History", "HORT": "Horticulture", "HTM": "Hospitality and Tourism Management", "HD": "Human Development", "HNFE": "Human Nutrition, Foods, and Exercise", "HUM": "Humanities", "NDIG": "Indigenous Studies", "ISE": "Industrial and Systems Engineering", "IDS": "Industrial Design", "EDIT": "Instructional Design & Tech", "ISC": "Integrated Science", "ITDS": "Interior Design", "IS": "International Studies", "ITAL": "Italian", "JPN": "Japanese", "JMC": "Journalism and Mass Communication", "JUD": "Judaic Studies", "LAR": "Landscape Architecture", "LAT": "Latin", "LDRS": "Leadership Studies", "LAHS": "Liberal Arts and Human Science", "MGT": "Management", "MKTG": "Marketing", "MSE": "Materials Science and Engineering", "MATH": "Mathematics", "ME": "Mechanical Engineering", "MTRG": "Meteorology", "MN": "Military Navy", "MS": "Military Sciences (AROTC)", "AS": "Military, Aerospace Studies", "MINE": "Mining and Minerals Engineerin", "MUS": "Music", "NANO": "Nanoscience", "NR": "Natural Resources", "NEUR": "Neuroscience", "NSEG": "Nuclear Science & Engineering", "PSVP": "Peace Studies", "PHIL": "Philosophy", "PPE": "Philosophy, Politics, and Econ", "PHYS": "Physics", "PPWS": "Plant Pathology, Physiology, and Weed Science", "PSCI": "Political Science", "PHS": "Population Health Sciences", "PORT": "Portuguese", "PM": "Property Management", "PSYC": "Psychology", "PR": "Public Relations", "REAL": "Real Estate", "RLCL": "Religion and Culture", "RED": "Residential Environment & Design", "RUS": "Russian", "SPES": "School of Plant & Environmental Science", "SPIA": "School of Pub & International Affairs", "STS": "Science Technology Studies", "STL": "Science, Technology, & Law", "SOC": "Sociology", "SPAN": "Spanish", "STAT": "Statistics", "SUMA": "Summer Academy", "SBIO": "Sustainable Biomaterials", "SYSB": "Systems Biology", "EDTE": "Technology Education", "TA": "Theatre and Cinema", "TBMH": "Trans Biol Medicine & Health", "UNIV": "University Course Series", "UH": "University Honors Program", "REG": "University Registrar", "UAP": "Urban Affairs and Planning", "WATR": "Water", "WGS": "Women's and Gender Studies"};
 const courses = DATA.courses;
 const $ = id => document.getElementById(id);
-const list = $('list'), search = $('search'), subjectSel = $('subject'), hideNT = $('hideNonTrad'), perPageSel = $('perPage'), levelSel = $('level');
+const list = $('list'), search = $('search'), subjectSel = $('subject'), hideNT = $('hideNonTrad'), perPageSel = $('perPage'), levelSel = $('level'), creditsSel = $('credits');
 
 // Non-traditional "courses": activity slots rather than taught classes.
 const NONTRAD = /\bstudy abroad\b|\btravel abroad\b|\bstudy tour\b|\b(indepdendent|independent|directed|individual|special)\s+(study|studies|research|reading)\b|\b(undergraduate|graduate|doctoral)\s+research\b|\bresearch\s+(and|project|experience)\b|^research$|\bthesis\b|\bdissertation\b|\binternship\b|\bpracticum\b|\bfield\s+(study|studies|work|experience)\b|\bcolloquium\b|\btutorial\b|\bco-op\b|\bcooperative\s+education\b|\bproject\s+and\s+report\b|\benrollment\b/i;
@@ -28,6 +28,13 @@ $('foot').textContent = `Source: ${DATA.source} · generated ${DATA.generated} �
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
 const hl = (s, q) => q ? esc(s).replace(new RegExp('(' + q.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')', 'gi'), '<mark>$1</mark>') : esc(s);
 
+// "3 cr" / "1-19 cr" — courses offered for a range of credits can be taken at any of them.
+const creditsLabel = c => {
+  const lo = c.credits_min, hi = c.credits_max;
+  if (lo == null) return '';
+  return (lo === hi ? lo : lo + '\u2013' + hi) + ' cr';
+};
+
 let page = 0;
 
 function render() {
@@ -35,10 +42,12 @@ function render() {
   const q = search.value.trim().toLowerCase();
   const subj = subjectSel.value;
   const lvl = levelSel.value;
+  const cred = creditsSel.value;
   const matches = [];
   for (const c of courses) {
     if (subj && c.subject !== subj) continue;
     if (lvl && c.number[0] !== lvl) continue;
+    if (cred && !(c.credits_min != null && c.credits_min <= +cred && +cred <= c.credits_max)) continue;
     if (hideNT.checked && isNonTrad(c)) continue;
     if (q && !(c.code.toLowerCase().includes(q) || c.title.toLowerCase().includes(q) || c.description.toLowerCase().includes(q))) continue;
     matches.push(c);
@@ -50,6 +59,7 @@ function render() {
         <div class="card-head" onclick="this.parentNode.classList.toggle('open')">
           <span class="code">${hl(c.code, q)}</span>
           <span class="title">${hl(c.title, q)}</span>
+          <span class="credits">${creditsLabel(c)}</span>
           <span class="chev">&#9654;</span>
         </div>
         <div class="desc">${hl(c.description, q)}</div>
@@ -69,6 +79,7 @@ function render() {
 search.addEventListener('input', () => { page = 0; render(); });
 subjectSel.addEventListener('change', () => { page = 0; render(); });
 levelSel.addEventListener('change', () => { page = 0; render(); });
+creditsSel.addEventListener('change', () => { page = 0; render(); });
 hideNT.addEventListener('change', () => { page = 0; render(); });
 perPageSel.addEventListener('change', () => { page = 0; render(); });
 render();

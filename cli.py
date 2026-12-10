@@ -42,7 +42,15 @@ def is_non_lecture(c):
     return bool(NONTRAD.search(c["title"])) and not NONTHESIS.search(c["title"])
 
 
-def filter_courses(courses, terms, subject=None, level=None, lecture_only=False):
+def credits_label(c):
+    """'3 cr' for fixed credit values, '1-19 cr' for ranges, '' if unknown."""
+    lo, hi = c.get("credits_min"), c.get("credits_max")
+    if lo is None:
+        return ""
+    return f"{lo} cr" if lo == hi else f"{lo}-{hi} cr"
+
+
+def filter_courses(courses, terms, subject=None, level=None, lecture_only=False, credits=None):
     """Same matching rules as the CLI and the webapp."""
     terms = [t.lower() for t in terms if t.strip()]
     out = []
@@ -51,6 +59,10 @@ def filter_courses(courses, terms, subject=None, level=None, lecture_only=False)
             continue
         if level and c["number"][0] != level:
             continue
+        if credits is not None:
+            lo, hi = c.get("credits_min"), c.get("credits_max")
+            if lo is None or not (lo <= credits <= hi):
+                continue
         if lecture_only and is_non_lecture(c):
             continue
         if terms:
@@ -76,7 +88,8 @@ def serve(path, port):
             if u.path == "/api/courses":
                 m = filter_courses(courses, qs.get("q", "").split(),
                                    qs.get("subject"), qs.get("level"),
-                                   qs.get("lecture_only", "") in ("1", "true", "yes"))
+                                   qs.get("lecture_only", "") in ("1", "true", "yes"),
+                                   int(qs["credits"]) if qs.get("credits", "").lstrip("-").isdigit() else None)
                 body = {"total": data["count"], "matches": len(m), "courses": m}
             elif u.path == "/health":
                 body = {"ok": True}
@@ -115,6 +128,8 @@ def main():
     ap.add_argument("query", nargs="*", help="search terms")
     ap.add_argument("--subject", help="subject code, e.g. CS (see --subjects)")
     ap.add_argument("--level", help="course level: first digit of the course number, e.g. 4")
+    ap.add_argument("--credits", type=int, metavar="N",
+                    help="courses offered for N credits (a 1-19 credit course matches any N in range)")
     ap.add_argument("--lecture-only", action="store_true",
                     help="hide non-lecture courses (research, thesis, study abroad, "
                          "internship, etc.) — same as the webapp's checkbox")
@@ -169,7 +184,8 @@ def main():
             emit(rows, False)
         return
 
-    matches = filter_courses(courses, args.query, args.subject, args.level, args.lecture_only)
+    matches = filter_courses(courses, args.query, args.subject, args.level, args.lecture_only,
+                             args.credits)
 
     if args.count:
         emit(str(len(matches)) if args.text else {"matches": len(matches)}, args.text)
@@ -185,7 +201,8 @@ def main():
     if args.text:
         for c in slice_:
             tag = " [non-lecture]" if is_non_lecture(c) else ""
-            print(f"{c['code']:<14} {c['title']}{tag}")
+            cr = credits_label(c)
+            print(f"{c['code']:<14} {c['title']}{' (' + cr + ')' if cr else ''}{tag}")
         print(f"-- showing {len(slice_)} of {len(matches)} matches, page {page} of {pages} --",
               file=sys.stderr)
         return
@@ -205,6 +222,8 @@ def main():
                 "number": c["number"],
                 "title": c["title"],
                 "non_lecture": is_non_lecture(c),
+                "credits_min": c.get("credits_min"),
+                "credits_max": c.get("credits_max"),
                 "description": c["description"],
             }
             for c in slice_

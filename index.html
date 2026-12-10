@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>VT Easy Classes Picker — No-Prerequisite Virginia Tech Courses</title>
-<meta name="description" content="Find easy classes at Virginia Tech with no prerequisites. Browse 3,929 VT courses with no prereqs or coreqs, filter by subject or level, or take a two-minute quiz for recommendations.">
+<meta name="description" content="Find easy classes at Virginia Tech with no prerequisites. Browse 3,929 VT courses, filter by subject, level or credits, or take a quiz for recommendations.">
 <link rel="canonical" href="https://workspcae31320.github.io/vt-easy-classes-picker/">
 <meta name="theme-color" content="#12141a">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -81,7 +81,7 @@
   <h2>Pick a way in</h2>
   <ul>
     <li><a href="browse.html">Browse all no-prerequisite courses</a> — search by code, title or
-        description; filter by subject, course level, or lectures only.</li>
+        description; filter by subject, course level, credit count, or lectures only.</li>
     <li><a href="quiz.html">Take the interest quiz</a> — ten either/or questions, then course
         recommendations that match your answers.</li>
     <li><a href="no_prereq_vt_classes.json">Download the dataset (JSON)</a> — for scripts,
@@ -93,6 +93,7 @@
      scripts or other apps:</p>
   <pre><code>python3 cli.py --count                      # 3,929 courses
 python3 cli.py --lecture-only --level 2      # 2000-level lectures
+python3 cli.py --credits 1 --lecture-only    # one-credit lectures
 python3 cli.py "data" --subject STAT         # full-text search
 python3 cli.py --serve                       # http://127.0.0.1:8765/api/courses</code></pre>
   <p><a href="https://github.com/workspcae31320/vt-easy-classes-picker#readme">Read the documentation
