@@ -29,14 +29,15 @@ python3 cli.py --credits 1 --lecture-only     # one-credit lectures
 python3 cli.py --majors open                  # open to all majors
 python3 cli.py --majors except                # excludes some majors
 python3 cli.py --majors only                  # specific majors only
+python3 cli.py --modality online_async        # online, no set meeting time
 python3 cli.py --level 4 --lecture-only       # 400-level lectures
 python3 cli.py quantum --subject PHYS         # search code, title, description
 python3 cli.py --page 2 --per-page 50         # pagination
 python3 cli.py --text                         # human-readable output (JSON by default)
 ```
 
-All filters combine: `--subject`, `--level`, `--credits`, `--majors`, `--lecture-only`,
-and query terms (AND'd).
+All filters combine: `--subject`, `--level`, `--credits`, `--majors`, `--modality`,
+`--lecture-only`, and query terms (AND'd).
 
 ## Dataset
 
@@ -51,7 +52,8 @@ and query terms (AND'd).
   "credits_max": 1,
   "major_policy": "except",
   "major_codes": ["CPE", "CS", "DCC", "SC"],
-  "restriction_term": "202701",
+  "modalities": ["in_person"],
+  "timetable_term": "202701",
   "description": "..."
 }
 ```
@@ -67,6 +69,9 @@ and query terms (AND'd).
   `major_codes`), or `null` when the course was not offered in any scanned term.
   1,695 of 3,929 courses (43%) have this data; the rest are listed in the catalog but
   not currently offered.
+- `modalities` lists the delivery formats of the course's sections: `in_person`, `hybrid`,
+  `online_sync`, `online_async`. Empty when no section was found or all sections are
+  arranged (independent study, thesis).
 
 ## Rebuilding
 

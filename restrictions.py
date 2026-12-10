@@ -34,6 +34,13 @@ _opener = urllib.request.build_opener(
 
 SECTION_RE = re.compile(
     r"P_ProcComments\?CRN=(\d+)&TERM=(\w+)&YEAR=(\d+)&SUBJ=([A-Z]+)&CRSE=([0-9A-Z]+)")
+
+MODALITIES = {
+    "Face-to-Face Instruction": "in_person",
+    "Hybrid (F2F & Online Instruc.)": "hybrid",
+    "Online with Synchronous Mtgs.": "online_sync",
+    "Online: Asynchronous": "online_async",
+}
 MAJOR_RE = re.compile(r"Major:\|(.{0,400}?)\|\s*Minor:", re.S)
 
 
@@ -45,12 +52,22 @@ def fetch(url, data=None):
 
 
 def sections(subject, term):
+    """One record per section, including the delivery modality from the results table."""
     html = fetch(SEARCH, {
         "TERMYEAR": term, "subj_code": subject, "CRSE_NUMBER": "", "crn": "",
         "CORE_CODE": "%", "CAMPUS": "0", "SCHDTYPE": "%", "open_only": "",
         "sess_code": "%", "inst_name": "", "BTN_PRESSED": "FIND class sections",
     })
-    return SECTION_RE.findall(html)
+    out = []
+    for row in re.split(r"<tr[^>]*>", html, flags=re.I):
+        m = SECTION_RE.search(row)
+        if not m:
+            continue
+        cells = [re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", c)).strip()
+                 for c in re.findall(r"<td[^>]*>(.*?)</td>", row, re.S | re.I)]
+        modality = next((MODALITIES[c] for c in cells if c in MODALITIES), None)
+        out.append((*m.groups(), modality))
+    return out
 
 
 def restriction(crn, term, year, subj, crse):
@@ -88,10 +105,15 @@ def main():
     for term in terms:
         with ThreadPoolExecutor(max_workers=4) as pool:
             found = list(pool.map(lambda s: sections(s, term), subjects))
-        first_crn = {}
+        first_crn, modalities = {}, {}
         for rows in found:
-            for crn, t, yr, subj, crse in rows:
-                first_crn.setdefault(f"{subj} {crse}", (crn, t, yr, subj, crse))
+            for crn, t, yr, subj, crse, modality in rows:
+                code = f"{subj} {crse}"
+                first_crn.setdefault(code, (crn, t, yr, subj, crse))
+                if modality:
+                    modalities.setdefault(code, set()).add(modality)
+        for code, mods in modalities.items():
+            cache.setdefault(code, {"text": None, "term": term})["modalities"] = sorted(mods)
         print(f"  {term}: {sum(len(r) for r in found)} sections, "
               f"{len(first_crn)} distinct courses", file=sys.stderr)
 
@@ -120,7 +142,8 @@ def main():
             continue
         policy, majors = classify(entry["text"])
         out[code] = {"policy": policy, "majors": majors,
-                     "term": entry["term"], "raw": entry["text"]}
+                     "term": entry["term"], "modalities": entry.get("modalities", []),
+                     "raw": entry["text"]}
     Path("banner_restrictions.json").write_text(json.dumps(out, indent=1))
 
     from collections import Counter
@@ -142,7 +165,8 @@ def merge(restrictions):
             "credits_min": c.get("credits_min"), "credits_max": c.get("credits_max"),
             "major_policy": r["policy"] if r else None,
             "major_codes": r["majors"] if r else [],
-            "restriction_term": r["term"] if r else None,
+            "modalities": r["modalities"] if r else [],
+            "timetable_term": r["term"] if r else None,
             "description": c["description"],
         })
     data["courses"] = rows

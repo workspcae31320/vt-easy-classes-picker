@@ -5,6 +5,7 @@ const list = $('list'), search = $('search'), subjectSel = $('subject'), hideNT 
 const levelBox = $('levelBox'), levelOpts = $('levelOpts'), levelLbl = $('levelLbl');
 const creditsBox = $('creditsBox'), creditsOpts = $('creditsOpts'), creditsLbl = $('creditsLbl');
 const majorsBox = $('majorsBox'), majorsOpts = $('majorsOpts'), majorsLbl = $('majorsLbl');
+const modalityBox = $('modalityBox'), modalityOpts = $('modalityOpts'), modalityLbl = $('modalityLbl');
 const MAJORS_FILTERS = [
   ['open', 'Open to all majors'],
   ['except', 'Excludes some majors'],
@@ -12,6 +13,16 @@ const MAJORS_FILTERS = [
   ['none', 'No data (not offered)'],
 ];
 const majorBucket = c => c.major_policy || 'none';
+
+const MODALITY_FILTERS = [
+  ['in_person', 'In person'],
+  ['hybrid', 'Hybrid'],
+  ['online_sync', 'Online (live)'],
+  ['online_async', 'Online (any time)'],
+  ['none', 'No data'],
+];
+const MODALITY_LABELS = Object.fromEntries(MODALITY_FILTERS);
+const modalityBucket = c => (c.modalities && c.modalities.length) ? c.modalities : ['none'];
 
 // Non-traditional "courses": activity slots rather than taught classes.
 const NONTRAD = /\bstudy abroad\b|\btravel abroad\b|\bstudy tour\b|\b(indepdendent|independent|directed|individual|special)\s+(study|studies|research|reading)\b|\b(undergraduate|graduate|doctoral)\s+research\b|\bresearch\s+(and|project|experience)\b|^research$|\bthesis\b|\bdissertation\b|\binternship\b|\bpracticum\b|\bfield\s+(study|studies|work|experience)\b|\bcolloquium\b|\btutorial\b|\bco-op\b|\bcooperative\s+education\b|\bproject\s+and\s+report\b|\benrollment\b/i;
@@ -42,6 +53,12 @@ for (const c of courses) majorCounts[majorBucket(c)] = (majorCounts[majorBucket(
 for (const [value, label] of MAJORS_FILTERS) {
   majorsOpts.appendChild(checkbox(value, `${label} (${majorCounts[value] || 0})`));
 }
+// populate format checkboxes (a course with several formats counts in each)
+const modalityCounts = {};
+for (const c of courses) for (const m of modalityBucket(c)) modalityCounts[m] = (modalityCounts[m] || 0) + 1;
+for (const [value, label] of MODALITY_FILTERS) {
+  modalityOpts.appendChild(checkbox(value, `${label} (${modalityCounts[value] || 0})`));
+}
 $('foot').textContent = `Source: ${DATA.source} · generated ${DATA.generated} · ${DATA.count} courses with no prerequisites/corequisites.`;
 
 const esc = s => s.replace(/[&<>"]/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
@@ -62,6 +79,9 @@ const majorLabel = c => {
   if (c.major_policy === 'only') return codes + ' only';
   return '';
 };
+
+// "in person + online" — a course may run sections in more than one format.
+const modalityLabel = c => (c.modalities || []).map(m => MODALITY_LABELS[m] || m).join(' + ');
 
 let page = 0;
 
@@ -88,12 +108,14 @@ function render() {
   const lvls = picked(levelOpts);
   const creds = picked(creditsOpts).map(Number);
   const mjs = picked(majorsOpts);
+  const fmts = picked(modalityOpts);
   const matches = [];
   for (const c of courses) {
     if (subj && c.subject !== subj) continue;
     if (lvls.length && !lvls.includes(c.number[0])) continue;
     if (creds.length && !(c.credits_min != null && creds.some(n => c.credits_min <= n && n <= c.credits_max))) continue;
     if (mjs.length && !mjs.includes(majorBucket(c))) continue;
+    if (fmts.length && !modalityBucket(c).some(m => fmts.includes(m))) continue;
     if (hideNT.checked && isNonTrad(c)) continue;
     if (q && !(c.code.toLowerCase().includes(q) || c.title.toLowerCase().includes(q) || c.description.toLowerCase().includes(q))) continue;
     matches.push(c);
@@ -107,6 +129,7 @@ function render() {
           <span class="title">${hl(c.title, q)}</span>
           <span class="credits">${creditsLabel(c)}</span>
           <span class="credits">${esc(majorLabel(c))}</span>
+          <span class="credits">${esc(modalityLabel(c))}</span>
           <span class="chev">&#9654;</span>
         </div>
         <div class="desc">${hl(c.description, q)}</div>
@@ -124,21 +147,22 @@ function render() {
   levelLbl.textContent = summarize(lvls);
   creditsLbl.textContent = summarize(creds);
   majorsLbl.textContent = summarize(mjs.map(v => (MAJORS_FILTERS.find(f => f[0] === v) || [v])[1].toLowerCase()));
+  modalityLbl.textContent = summarize(fmts.map(v => (MODALITY_FILTERS.find(f => f[0] === v) || [v])[1].toLowerCase()));
 }
 
 search.addEventListener('input', () => { page = 0; render(); });
 subjectSel.addEventListener('change', () => { page = 0; render(); });
-for (const box of [levelOpts, creditsOpts, majorsOpts]) {
+for (const box of [levelOpts, creditsOpts, majorsOpts, modalityOpts]) {
   box.addEventListener('change', () => { page = 0; render(); });
 }
 // close an open filter menu when clicking anywhere else
-for (const box of [levelBox, creditsBox, majorsBox]) {
+for (const box of [levelBox, creditsBox, majorsBox, modalityBox]) {
   box.addEventListener('toggle', () => {
-    if (box.open) for (const other of [levelBox, creditsBox, majorsBox]) if (other !== box) other.open = false;
+    if (box.open) for (const other of [levelBox, creditsBox, majorsBox, modalityBox]) if (other !== box) other.open = false;
   });
 }
 document.addEventListener('click', e => {
-  for (const box of [levelBox, creditsBox, majorsBox]) if (box.open && !box.contains(e.target)) box.open = false;
+  for (const box of [levelBox, creditsBox, majorsBox, modalityBox]) if (box.open && !box.contains(e.target)) box.open = false;
 });
 hideNT.addEventListener('change', () => { page = 0; render(); });
 perPageSel.addEventListener('change', () => { page = 0; render(); });

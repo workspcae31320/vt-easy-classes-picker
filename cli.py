@@ -51,7 +51,7 @@ def credits_label(c):
 
 
 def filter_courses(courses, terms, subject=None, level=None, lecture_only=False, credits=None,
-                   majors=None):
+                   majors=None, modality=None):
     """Same matching rules as the CLI and the webapp."""
     terms = [t.lower() for t in terms if t.strip()]
     out = []
@@ -67,6 +67,10 @@ def filter_courses(courses, terms, subject=None, level=None, lecture_only=False,
         if majors:
             bucket = c.get("major_policy") or "none"
             if bucket != majors:
+                continue
+        if modality:
+            formats = c.get("modalities") or ["none"]
+            if modality not in formats:
                 continue
         if lecture_only and is_non_lecture(c):
             continue
@@ -98,6 +102,9 @@ def main():
     ap.add_argument("--level", help="course level: first digit of the course number, e.g. 4")
     ap.add_argument("--credits", type=int, metavar="N",
                     help="courses offered for N credits (a 1-19 credit course matches any N in range)")
+    ap.add_argument("--modality", choices=["in_person", "hybrid", "online_sync", "online_async", "none"],
+                    metavar="{in_person,hybrid,online_sync,online_async,none}",
+                    help="delivery format from the timetable (none = not offered)")
     ap.add_argument("--majors", choices=["open", "except", "only", "none"], metavar="{open,except,only,none}",
                     help="major policy from VT Banner: open (all majors), except (excludes some), "
                          "only (specific majors only), none (not offered in a scanned term)")
@@ -148,7 +155,7 @@ def main():
         return
 
     matches = filter_courses(courses, args.query, args.subject, args.level, args.lecture_only,
-                             args.credits, args.majors)
+                             args.credits, args.majors, args.modality)
 
     if args.count:
         emit(str(len(matches)) if args.text else {"matches": len(matches)}, args.text)
@@ -167,7 +174,8 @@ def main():
             cr = credits_label(c)
             majors = (f" [{'/'.join(c['major_codes'])}]" if c.get("major_policy") == "only"
                       else f" [not {','.join(c['major_codes'])}]" if c.get("major_policy") == "except" else "")
-            print(f"{c['code']:<14} {c['title']}{' (' + cr + ')' if cr else ''}{majors}{tag}")
+            fmt = f" [{', '.join(c['modalities'])}]" if c.get("modalities") else ""
+            print(f"{c['code']:<14} {c['title']}{' (' + cr + ')' if cr else ''}{majors}{fmt}{tag}")
         print(f"-- showing {len(slice_)} of {len(matches)} matches, page {page} of {pages} --",
               file=sys.stderr)
         return
@@ -191,6 +199,7 @@ def main():
                 "credits_max": c.get("credits_max"),
                 "major_policy": c.get("major_policy"),
                 "major_codes": c.get("major_codes"),
+                "modalities": c.get("modalities"),
                 "description": c["description"],
             }
             for c in slice_
