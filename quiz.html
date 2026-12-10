@@ -61,12 +61,12 @@
 <body>
 <main>
   <h1>VT <span>Easy Classes</span> Picker</h1>
-  <p class="sub">Ten quick questions &mdash; either/or picks and small scenarios, no wrong answers &mdash;
-     then course recommendations from Virginia Tech's no-prerequisite catalog.
-     <a href="browse.html">Browse all courses instead &rarr;</a></p>
+  <p class="sub">Ten questions, no wrong answers. At the end you get Virginia Tech courses
+     matched to your interests &mdash; none of which have prerequisites.
+     <a href="browse.html">Browse the whole catalog instead &rarr;</a></p>
 
   <section id="greet" class="panel">
-    <p style="margin-bottom:12px">How many courses would you like recommended?</p>
+    <p style="margin-bottom:12px">How many courses should we recommend?</p>
     <input type="number" id="count" min="1" max="20" value="5">
     <span style="color:var(--muted);font-size:13px"> (1&ndash;20)</span>
     <div style="margin-top:16px"><button class="big-btn" id="startBtn">Start the quiz</button></div>
@@ -80,7 +80,7 @@
   <section id="results" hidden>
     <div class="panel">
       <p><strong id="resultSummary"></strong></p>
-      <p class="sub" style="margin:8px 0 0">Click a course to read its description.</p>
+      <p class="sub" style="margin:8px 0 0">Select a course to read its catalog description.</p>
     </div>
     <div id="picks"></div>
     <button class="big-btn" id="againBtn">Retake the quiz</button>
@@ -93,64 +93,64 @@
 const esc = s => String(s).replace(/[&<>"]/g, ch => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[ch]));
 
 const QUESTIONS = [
-  { q: "Two free Saturdays, same money, no obligations. Which do you actually pick?", opts: [
-    ["Rebuild a friend's bike from the bare frame", "build"],
-    ["Hike a ridge and try to name everything growing on it", "nature"],
-    ["Cook a long dinner for eight people", "health"],
-    ["Catch a local band at a bar you've never been to", "arts"],
-    ["A language-exchange night at a caf\u00e9 downtown", "languages"]] },
-  { q: "Group project, week three. What makes you quietly lose it?", opts: [
-    ["The numbers don't add up and nobody has checked them", "business"],
-    ["The draft reads like it was written by a robot", "words"],
-    ["The slides are ugly and nothing lines up", "arts"],
-    ["Nobody has talked to a single person this is supposed to help", "social"]] },
-  { q: "Four problems land on the same table. Which one do you reach for first?", opts: [
-    ["An app that crashes every time it rains", "tech"],
+  { q: "A Saturday with nothing on it. What do you do?", opts: [
+    ["Strip and rebuild a friend's bike", "build"],
+    ["Hike a ridge and name the plants along it", "nature"],
+    ["Cook a long dinner for eight", "health"],
+    ["See a band you've never heard of", "arts"],
+    ["Join a language exchange at a caf\u00e9", "languages"]] },
+  { q: "Three weeks into a group project, what bothers you most?", opts: [
+    ["Numbers nobody has checked", "business"],
+    ["Prose that reads like a machine wrote it", "words"],
+    ["Slides that don't line up", "arts"],
+    ["Nobody has spoken to the people this affects", "social"]] },
+  { q: "You have one afternoon and four problems. Which do you take?", opts: [
+    ["An app that crashes whenever it rains", "tech"],
     ["A footbridge with a crack nobody can explain", "build"],
     ["A creek turning green below the farm", "nature"],
     ["A clinic that keeps losing track of follow-ups", "health"]] },
-  { q: "You can sit in on any class \u2014 no credit, no grade. Which one?", opts: [
+  { q: "You can sit in on any course, no credit and no grade. Which one?", opts: [
     ["How Machines Learn", "tech"],
     ["Southern Literature and Its Ghosts", "words"],
     ["Japanese Pop Culture", "languages"],
     ["The Psychology of Politics", "social"]] },
-  { q: "And which of these would you genuinely dread? (One pick.)", opts: [
+  { q: "Which of these would you genuinely dread?", opts: [
     ["Debugging someone else's 500-line script", "tech", -1],
     ["Pitching an idea to a room of strangers", "business", -1],
-    ["Memorising 200 irregular verb forms", "languages", -1],
+    ["Memorizing 200 irregular verbs", "languages", -1],
     ["Writing a twelve-page research paper", "words", -1]] },
-  { q: "It's 11pm and you're still up watching or reading\u2026", opts: [
+  { q: "It's 11 p.m. and you're still up, reading or watching\u2026", opts: [
     ["a documentary about a city running out of water", "social"],
-    ["a long read about how a company set a billion dollars on fire", "business"],
-    ["a nature film where something eventually eats something else", "nature"],
-    ["essays about a writer you have loved for years", "words"]] },
-  { q: "A genie offers one work superpower. Choose.", opts: [
-    ["See the pattern hiding inside a messy dataset", "tech"],
-    ["Walk into a room and know who isn't okay", "health"],
+    ["a long read about how a company lost a billion dollars", "business"],
+    ["a nature film in which something eats something else", "nature"],
+    ["essays by a writer you've loved for years", "words"]] },
+  { q: "You get one superpower, but it only works at work. Which do you take?", opts: [
+    ["See the pattern inside a messy dataset", "tech"],
+    ["Tell at a glance who in the room is not okay", "health"],
     ["Make anything look good in ten minutes", "arts"],
     ["Talk anyone into almost anything", "business"],
-    ["Pick up a new language in a single season", "languages"]] },
-  { q: "You get to design your own workspace. What's in it?", opts: [
-    ["A bench, real tools, and three half-finished projects", "build"],
-    ["Plants everywhere and a window that actually opens", "nature"],
-    ["A wall-sized whiteboard covered in an argument", "words"],
+    ["Learn a language in a single season", "languages"]] },
+  { q: "You're setting up a workspace from scratch. What goes in it?", opts: [
+    ["A bench, real tools, three half-finished projects", "build"],
+    ["Plants everywhere and a window that opens", "nature"],
+    ["A wall-sized whiteboard covered in argument", "words"],
     ["Speakers, good light, something half-painted", "arts"]] },
-  { q: "You land in a city you've never seen. First move?", opts: [
-    ["Find the oldest building and work out how it's still standing", "build"],
-    ["Follow the trail out of town until the city stops", "nature"],
-    ["Ask a stranger how they ended up living here", "social"],
-    ["Buy a book in a language you can't read yet", "languages"]] },
-  { q: "Ten years out, what would you be proudest to have made?", opts: [
-    ["Something I built that still works", "build"],
+  { q: "You've got a free afternoon in a city you've never visited. Where do you start?", opts: [
+    ["The oldest building in town, to see how it still stands", "build"],
+    ["The trail out of town, until the city stops", "nature"],
+    ["A stranger, to ask how they ended up living here", "social"],
+    ["A bookshop, for a book in a language you can't read", "languages"]] },
+  { q: "In ten years, what would you be proudest to have built?", opts: [
+    ["Something that still works", "build"],
     ["A system thousands of people quietly depend on", "tech"],
-    ["A student who got somewhere because I didn't give up on them", "social"],
+    ["A student who got somewhere because you didn't give up", "social"],
     ["A company that pays its people properly", "business"]] },
 ];
 
 const TAG_LABELS = {
-  tech: "technology", build: "engineering", nature: "life & environment",
-  health: "health", business: "business", arts: "arts & design",
-  social: "people & society", words: "writing & ideas", languages: "languages & culture",
+  tech: "technology", build: "engineering", nature: "the natural world",
+  health: "health and medicine", business: "business", arts: "art and design",
+  social: "people and society", words: "writing and ideas", languages: "languages and cultures",
 };
 
 // subject -> interest tag
@@ -255,6 +255,17 @@ function pickCourses(courses, tagCounts, n) {
   return picks;
 }
 
+// "toward engineering and the natural world", strongest first; null if no lean.
+function profile(tagCounts) {
+  const top = Object.entries(tagCounts)
+    .filter(([, n]) => n > 0)
+    .sort((a, b) => b[1] - a[1])
+    .slice(0, 2)
+    .map(([t]) => TAG_LABELS[t]);
+  if (!top.length) return null;
+  return "toward " + (top.length > 1 ? top[0] + " and " + top[1] : top[0]);
+}
+
 // ---------- DOM wiring ----------
 if (typeof document !== "undefined") {
   const $ = id => document.getElementById(id);
@@ -324,34 +335,24 @@ if (typeof document !== "undefined") {
     });
   }
 
-  // "engineering and life & environment", strongest first.
-  function profile(tagCounts) {
-    const top = Object.entries(tagCounts)
-      .filter(([, n]) => n > 0)
-      .sort((a, b) => b[1] - a[1])
-      .slice(0, 2)
-      .map(([t]) => TAG_LABELS[t]);
-    return top.length ? top.join(" and ") : "a little of everything";
-  }
-
   async function run(tagCounts, n) {
     $("quiz").hidden = true;
     $("results").hidden = false;
-    $("resultSummary").textContent = "Picking " + n + " courses\u2026";
+    $("resultSummary").textContent = "Choosing " + n + " courses\u2026";
     $("picks").innerHTML = "";
     try {
       if (!courses) courses = await loadCourses();
     } catch (e) {
       $("resultSummary").innerHTML =
-        '<span class="err">Could not load the course data.</span> Run ' +
-        '<code>python3 cli.py --serve</code> in the project folder, or open this page from a local ' +
-        'copy of the repo, then retake the quiz.';
+        '<span class="err">Course data did not load.</span> Start the local server with ' +
+        '<code>python3 cli.py --serve</code>, then retake the quiz.';
       return;
     }
     const picks = pickCourses(courses, tagCounts, n);
+    const lean = profile(tagCounts);
     $("resultSummary").textContent =
-      "You lean toward " + profile(tagCounts) + ". " +
-      picks.length + " courses that fit:";
+      (lean ? "Your answers lean " + lean + ". " : "") +
+      picks.length + " courses that match:";
     for (const { c, matched } of picks) {
       const card = document.createElement("div");
       card.className = "card";
